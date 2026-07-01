@@ -1,5 +1,5 @@
 +++
-title = "carrer-gap-analyser"
+title = "Career Gap Analyser"
 description = "Intelligent tool designed to analyze career gaps and provide professional insights for growth."
 date = "2023-01-01"
 
@@ -7,5 +7,5 @@ date = "2023-01-01"
 tags = ["Python", "React", "Data Analysis"]
 
 [extra]
-url = "https://github.com/sai21-learn/carrer-gap-analyser"
+url = "https://github.com/whysooraj/carrer-gap-analyser"
 +++

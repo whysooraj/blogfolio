@@ -1,5 +1,5 @@
 title = "whysooraj's Portfolio"
-base_url = "https://whysooraj.fun"
+base_url = "https://whysooraj.fun/"
 description = "Portfolio showcasing projects and research."
 theme = "axetrine"
 compile_sass = true
@@ -17,7 +17,7 @@ accent_color = "hsl(0, 0%, 50%)"
 timezone = "Asia/Kolkata"
 date_format = "%d %B %Y"
 date_locale = "en_IN"
-source_url = "https://github.com/sai21-learn"
+source_url = "https://github.com/whysooraj"
 styles = ["custom.css"]
 
 [extra.meta]
@@ -39,6 +39,6 @@ copyright = "© $YEAR Sooraj"
 show_powered_by = true
 show_source = true
 socials = [
-  { url = "https://github.com/sai21-learn", icon = "github" },
+  { url = "https://github.com/whysooraj", icon = "github" },
   { url = "https://linkedin.com/in/whysooraj", icon = "linkedin" }
 ]

@@ -7,5 +7,5 @@ date = "2023-01-01"
 tags = ["JavaScript", "APIs", "Maps"]
 
 [extra]
-url = "https://github.com/sai21-learn/Amphan"
+url = "https://github.com/whysooraj/Amphan"
 +++

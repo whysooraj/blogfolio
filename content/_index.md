@@ -5,7 +5,7 @@ insert_anchor_links = "left"
 no_header = true
 scripts = ["js/home.js"]
 socials = [
-  { url = "https://github.com/sai21-learn", name = "GitHub", icon = "https://simpleicons.org/icons/github.svg" },
+  { url = "https://github.com/whysooraj", name = "GitHub", icon = "https://simpleicons.org/icons/github.svg" },
   { url = "https://linkedin.com/in/whysooraj", name = "LinkedIn", icon = "https://simpleicons.org/icons/linkedin.svg" }
 ]
 contacts = [
@@ -43,7 +43,7 @@ Currently a quantum research intern at Quantum Nexus Technologies.
 
   <li class="card">
     <h3>GitHub Contributions</h3>
-    {{ github_grid(username="sai21-learn", color="#40c463") }}
+    {{ github_grid(username="whysooraj", color="#40c463") }}
   </li>
 </ul>
 

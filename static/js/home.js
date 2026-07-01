@@ -12,8 +12,14 @@
     clock.textContent = localTime;
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
+  function initClock() {
     updateClock();
     setInterval(updateClock, 1000);
-  });
+  }
+
+  if (document.readyState !== "loading") {
+    initClock();
+  } else {
+    document.addEventListener("DOMContentLoaded", initClock);
+  }
 })();
