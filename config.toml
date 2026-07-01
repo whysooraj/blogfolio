@@ -18,6 +18,7 @@ timezone = "Asia/Kolkata"
 date_format = "%d %B %Y"
 date_locale = "en_IN"
 source_url = "https://github.com/sai21-learn"
+styles = ["custom.css"]
 
 [extra.meta]
 favicon = "S"

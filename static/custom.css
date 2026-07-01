@@ -1,0 +1,20 @@
+/* Custom mobile and layout fixes for whysooraj.fun */
+/* ponytail: flex-based masonry layout rather than dynamic JS masonry grid. Ceiling: items wrap in rows, layout may have unequal height columns. Upgrade path: use CSS columns, grid-masonry, or a library like Masonry.js. */
+.masonry {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.card {
+  flex: 1 1 300px;
+  border: 2px solid var(--accent);
+  padding: 1.5rem;
+  background-color: var(--background);
+}
+#clock {
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
