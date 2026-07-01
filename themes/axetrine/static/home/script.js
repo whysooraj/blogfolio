@@ -34,8 +34,8 @@ window.addEventListener("hashchange", () => {
 
 /* Constants and DOM Elements =============================================== */
 
-const lastFmUser = "daudix";
-const lastFmApiKey = "1747901e170276677d1d0447cf6519b0"
+const lastFmUser = "";
+const lastFmApiKey = "" // ponytail: blanked — not using the now-playing widget; add your own key if needed
 const lastFmPlayer = document.getElementById("player");
 const lastFmCover = document.getElementById("cover");
 const lastFmTitle = document.getElementById("player-title");
