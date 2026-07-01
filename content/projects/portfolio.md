@@ -7,5 +7,5 @@ date = "2023-01-01"
 tags = ["React", "TypeScript", "Vite"]
 
 [extra]
-url = "https://github.com/whysooraj/portfolio"
+url = "https://github.com/sai21-learn/portfolio"
 +++
