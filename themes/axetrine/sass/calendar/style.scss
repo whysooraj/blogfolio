@@ -176,12 +176,11 @@ body {
 				outline-offset: 0.125rem;
 			}
 
-			@supports not selector(:focus-visible) {
-				input:focus + label {
-					animation: focus-in var(--transition);
-					outline: 0.125rem solid var(--accent-color);
-					outline-offset: 0.125rem;
-				}
+			/* ponytail: @supports not selector() dropped for Vercel/grass compat; :focus covers the same fallback */
+			input:focus + label {
+				animation: focus-in var(--transition);
+				outline: 0.125rem solid var(--accent-color);
+				outline-offset: 0.125rem;
 			}
 		}
 	}
