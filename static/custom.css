@@ -1,5 +1,44 @@
 /* Custom mobile and layout fixes for whysooraj.fun */
 /* ponytail: flex-based masonry layout rather than dynamic JS masonry grid. Ceiling: items wrap in rows, layout may have unequal height columns. Upgrade path: use CSS columns, grid-masonry, or a library like Masonry.js. */
+
+/* ── Hero Layout ─────────────────────────────────────── */
+/* Override theme hero: text centered-left, avatar anchored right */
+.hero-container {
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 2rem !important;
+  padding: 0 2rem !important;
+  flex-wrap: nowrap !important;
+}
+
+.hero-content {
+  flex: 1 1 auto !important;
+  text-align: left !important;
+  max-width: 480px !important;
+}
+
+.retro-avatar-container {
+  flex: 0 0 auto !important;
+  margin-left: auto;
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column-reverse !important;
+    justify-content: center !important;
+    padding: 2rem 1rem !important;
+    flex-wrap: wrap !important;
+  }
+  .hero-content {
+    text-align: center !important;
+    max-width: 100% !important;
+  }
+  .retro-avatar-container {
+    margin-left: 0;
+  }
+}
+
+/* ── Grid Layout ─────────────────────────────────────── */
 .portfolio-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -222,4 +261,72 @@
   font-size: 0.7rem;
   color: #000;
   font-weight: bold;
+}
+
+/* ── Hyperfixation Pills ─────────────────────────────── */
+.hyperfixation-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  list-style: none;
+  padding: 0;
+}
+
+.hyperfixation-pills li {
+  background: var(--surface-solid, #1a1a2e);
+  border: 1px solid var(--accent-color);
+  color: var(--fg-color);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: background 0.15s ease, color 0.15s ease;
+  cursor: default;
+  white-space: nowrap;
+}
+
+.hyperfixation-pills li:hover {
+  background: var(--accent-color);
+  color: #fff;
+}
+
+/* ── Section heading spacing fix ─────────────────────── */
+.portfolio-column article h3 {
+  margin-top: 0;
+}
+
+/* ── Mini desktop container should not have extra padding ─ */
+#mini-desktop-wrapper {
+  padding: 0;
+  overflow: hidden;
+}
+
+/* ── Fancy list override: use pills instead of bullets ── */
+article.fancy-list ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+article.fancy-list ul li {
+  background: var(--surface-solid, #1a1a2e);
+  border: 1px solid var(--accent-color);
+  color: var(--fg-color);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+  cursor: default;
+  white-space: nowrap;
+}
+
+article.fancy-list ul li:hover {
+  background: var(--accent-color);
+  color: #fff;
 }

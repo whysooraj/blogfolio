@@ -1,0 +1,50 @@
+{% set avatar_src = src | default(value="/images/avatar.png") %} {% set
+avatar_alt = alt | default(value="Avatar") %} {% set avatar_size = size |
+default(value="180px") %} {% set avatar_rotation = rotation |
+default(value="6deg") %} {% set border_color = border | default(value="#D10028")
+%}
+
+<div
+  class="retro-avatar-container"
+  style="--avatar-rotation: {{ avatar_rotation }};"
+>
+  <span class="retro-avatar-frame" style="--avatar-size: {{ avatar_size }}; --avatar-border-color: {{ border_color }};">
+    <img
+      src="{{ avatar_src }}"
+      alt="{{ avatar_alt }}"
+      class="retro-avatar no-hover"
+    />
+  </span>
+  <span class="retro-avatar-status">[ STATUS: <strong>OVERCLOCKED</strong> ]</span>
+</div>
+
+<script>
+(function() {
+  const avatars = document.querySelectorAll('.retro-avatar-container:not([data-retro-avatar-ready])');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  avatars.forEach(avatar => {
+    avatar.dataset.retroAvatarReady = 'true';
+
+    avatar.addEventListener('pointermove', event => {
+      if (reduceMotion.matches) return;
+
+      const rect = avatar.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+      const clampedX = Math.min(Math.max(x, 0), 1);
+      const clampedY = Math.min(Math.max(y, 0), 1);
+
+      avatar.style.setProperty('--avatar-glare-x', `${clampedX * 100}%`);
+      avatar.style.setProperty('--avatar-glare-y', `${clampedY * 100}%`);
+      avatar.style.setProperty('--avatar-tilt-x', `${(0.5 - clampedY) * 30}deg`);
+      avatar.style.setProperty('--avatar-tilt-y', `${(clampedX - 0.5) * 30}deg`);
+    });
+
+    avatar.addEventListener('pointerleave', () => {
+      avatar.style.setProperty('--avatar-tilt-x', '0deg');
+      avatar.style.setProperty('--avatar-tilt-y', '0deg');
+    });
+  });
+})();
+</script>

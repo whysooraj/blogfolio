@@ -1,0 +1,10 @@
+name = "Axetrine"
+description = "Elegant, pretty, and snappy Zola theme - Axenide fork."
+license = "MIT"
+homepage = "https://axeni.de"
+min_version = "0.22.1"
+demo = "https://ametrine.daudix.one"
+
+[author]
+name = "David Lapshin"
+homepage = "https://daudix.one"
