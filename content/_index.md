@@ -21,37 +21,112 @@ Currently a quantum research intern at Quantum Nexus Technologies.
 
 ---
 
-<ul class="masonry">
-  <li>
-    <article>
-      <h3>About Me</h3>
-      <p>I'm from Vizag, India. I've always been drawn to technology and science.</p>
-      <p><strong>I am {{ age() }} years old.</strong></p>
-      <p>2006, what a year. September 21st — it was a Thursday. A cold night in Vizag. I was extracted successfully, eyes wide open, and my first thought was general relativity and quantum mechanics still haven't been unified — what a shame. Then I cried a lot. Wouldn't you? u_u</p>
-    </article>
-  </li>
+<div class="portfolio-grid">
+<div class="portfolio-column">
+<article>
+<img src="images/banner_nebula.jpg" alt="Space Nebula Banner">
+<h3>About Me</h3>
+<p>I'm from Vizag, India. I've always been drawn to technology and science.</p>
+<p><strong>I am {{ age() }} years old.</strong></p>
+<p>2006, what a year. September 21st — it was a Thursday. A cold night in Vizag. I was extracted successfully, eyes wide open, and my first thought was general relativity and quantum mechanics still haven't been unified — what a shame. Then I cried a lot. Wouldn't you? u_u</p>
+</article>
 
-  <li>
-    <article>
-      <h3>Hyperfixations</h3>
-      <ul>
-        <li>Quantum computing / physics</li>
-        <li>Open source</li>
-        <li>Spider-Man (both games platinumed)</li>
-        <li>Clash Royale (perpetually mid-tilt)</li>
-        <li>Chess (played like code — too fast, mostly winging it)</li>
-        <li>Music (answer changes weekly)</li>
-      </ul>
-    </article>
-  </li>
-
-  <li>
-    <article>
-      <h3>GitHub Contributions</h3>
-      {{ github_grid(username="whysooraj", color="#40c463") }}
-    </article>
-  </li>
+<article class="fancy-list">
+<h3>✨ Hyperfixations:</h3>
+<ul>
+<li>Quantum computing / physics</li>
+<li>Open source</li>
+<li>Spider-Man (both games platinumed)</li>
+<li>Clash Royale (perpetually mid-tilt)</li>
+<li>Chess (played like code — too fast, mostly winging it)</li>
+<li>Music (answer changes weekly)</li>
 </ul>
+</article>
+</div>
+
+<div class="portfolio-column">
+<article>
+<div id="mini-desktop">
+<div class="desktop-icons">
+<div class="desktop-icon" data-window="bio-window">
+<div class="icon-sprite bio-icon">📝</div>
+<span>bio.txt</span>
+</div>
+<div class="desktop-icon" data-window="qsim-window">
+<div class="icon-sprite qsim-icon">⚛️</div>
+<span>q-sim.exe</span>
+</div>
+<div class="desktop-icon" data-window="clicker-window">
+<div class="icon-sprite clicker-icon">🎮</div>
+<span>game.exe</span>
+</div>
+</div>
+
+<div class="desktop-window" id="bio-window" style="left: 45px; top: 15px; display: none;">
+<div class="window-titlebar">
+<span>bio.txt - Notepad</span>
+<div class="window-controls">
+<button class="close-btn">×</button>
+</div>
+</div>
+<div class="window-body">
+<p>Hello! I am Sooraj.</p>
+<p>A quantum intern who likes building web apps, playing games, and trying to unify physics with code.</p>
+<p>Type of guy to spend 3 hours automating a 5-second task.</p>
+</div>
+</div>
+
+<div class="desktop-window" id="qsim-window" style="left: 55px; top: 35px; display: none;">
+<div class="window-titlebar">
+<span>Quantum Simulator 1.0</span>
+<div class="window-controls">
+<button class="close-btn">×</button>
+</div>
+</div>
+<div class="window-body">
+<p>Qubit State:</p>
+<div style="font-weight: bold; text-align: center; margin: 10px 0; font-size: 1.1rem;" id="qubit-state">|ψ⟩ = cos(θ/2)|0⟩ + e^(iφ)sin(θ/2)|1⟩</div>
+<div style="display: flex; gap: 5px; justify-content: center;">
+<button id="btn-measure" style="padding: 2px 8px; font-family: monospace; font-size: 0.7rem; cursor: pointer;">Measure Qubit</button>
+<button id="btn-reset" style="padding: 2px 8px; font-family: monospace; font-size: 0.7rem; cursor: pointer;">Superposition</button>
+</div>
+<div id="measure-result" style="text-align: center; margin-top: 10px; font-weight: bold; color: #000080;"></div>
+</div>
+</div>
+
+<div class="desktop-window" id="clicker-window" style="left: 65px; top: 55px; display: none;">
+<div class="window-titlebar">
+<span>Quantum Clicker</span>
+<div class="window-controls">
+<button class="close-btn">×</button>
+</div>
+</div>
+<div class="window-body" style="text-align: center;">
+<p>Coherence Score: <span id="coherence-score" style="font-weight: bold;">0</span>%</p>
+<button id="btn-cohere" style="padding: 4px 10px; font-family: monospace; font-size: 0.75rem; cursor: pointer; margin: 5px 0;">Pulse Laser</button>
+<p style="font-size: 0.65rem; color: #666;" id="cohere-status">Keep coherence high!</p>
+</div>
+</div>
+
+<div class="desktop-taskbar">
+<button class="start-button">
+<span style="font-size: 0.85rem;">💻</span> Start
+</button>
+<div class="taskbar-clock" id="taskbar-time">00:00</div>
+</div>
+</div>
+
+<h3>👾 Research & Interfacing</h3>
+<p>My interest in technology and nature drives me to build projects that bridge the gaps between classical computing, quantum simulation, and code.</p>
+<p>I honestly enjoy coding, solving problems, and debugging edge cases. It's like a puzzle I get to solve every day, and I love seeing ideas come to life through code.</p>
+</article>
+
+<article>
+<h3>GitHub Contributions</h3>
+{{ github_grid(username="whysooraj", color="#40c463") }}
+</article>
+</div>
+</div>
 
 ---
 
