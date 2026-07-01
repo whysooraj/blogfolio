@@ -7,6 +7,11 @@ minify_html = true
 build_search_index = true
 default_language = "en"
 
+taxonomies = [
+  { name = "tags", feed = true, paginate_by = 10 }
+]
+
+
 [extra]
 accent_color = "hsl(0, 0%, 50%)"
 timezone = "Asia/Kolkata"
