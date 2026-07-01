@@ -1,6 +1,6 @@
 <span id="age">
 	{%- set year = 31556926 -%}
-	{%- set birth = 1150050600 -%}
+	{%- set birth = 1158777000 -%}
 	{%- set now = now(utc=true) | date(format="%s") | int -%}
 	{%- set age = (now - birth) / year -%}
 	{%- set delay = 0 -%}
@@ -28,7 +28,7 @@
 		const ageEl = document.getElementById('age');
 		if (!ageEl) return;
 
-		const birth = 1150050600;
+		const birth = 1158777000;
 		const yearSeconds = 31556926;
 		let isLocked = false;
 
