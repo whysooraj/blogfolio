@@ -189,9 +189,22 @@
     }
   }
 
+  function initScrollIndicator() {
+    const indicator = document.querySelector(".scroll-indicator");
+    if (!indicator) return;
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 80) {
+        indicator.classList.add("hidden");
+      } else {
+        indicator.classList.remove("hidden");
+      }
+    });
+  }
+
   function initAll() {
     initClock();
     initDesktop();
+    initScrollIndicator();
   }
 
   if (document.readyState !== "loading") {

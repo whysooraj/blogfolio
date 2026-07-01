@@ -13,11 +13,28 @@ contacts = [
 ]
 +++
 
-{{ retro_text(text="whysooraj", tag="h1") }}
+<div class="hero-wrapper">
+<div class="hero-container">
+<div class="hero-content">
 
-I'm **Sooraj**, known on the internet as **whysooraj**.
-I like to play games, listen to music, and code.
-Currently a quantum research intern at Quantum Nexus Technologies.
+{{ retro_text(text=["w","h","y","s","o","o","r","a","j"], tag="h1") }}
+
+I'm **Sooraj**, known on the Internet as **whysooraj**.
+
+Future quantum research intern, technologist and developer.
+I create software, simulate physics, and build tools.
+
+</div>
+
+{{ retro_avatar(src="images/avatar.jpg", alt="whysooraj Avatar", size="180px", rotation="-6deg", border="#D10028") }}
+
+</div>
+</div>
+
+<div class="scroll-indicator" onclick="document.getElementById('about-me').scrollIntoView({behavior: 'smooth'})">
+{{ axie_icon() }}
+{{ arrow_note(target="about-me", text="Pssst... There's more.", start_dir="right", end_dir="top", color="accent") }}
+</div>
 
 ---
 
