@@ -13,7 +13,7 @@ contacts = [
 ]
 +++
 
-<div class="hero-wrapper">
+<div class="hero-wrapper snap-section">
 <div class="hero-container">
 <div class="hero-content">
 

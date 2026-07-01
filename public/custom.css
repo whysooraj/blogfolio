@@ -7,8 +7,20 @@
   justify-content: space-between !important;
   align-items: center !important;
   gap: 2rem !important;
-  padding: 0 2rem !important;
+  padding: 0 4rem !important;
   flex-wrap: nowrap !important;
+  max-width: 1100px !important;
+  width: 100% !important;
+}
+
+/* Make the hero wrapper fill full viewport and center content */
+.hero-wrapper.snap-section {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: calc(100vh - 3.75rem) !important;
+  padding-bottom: 4rem !important;
 }
 
 .hero-content {
@@ -26,7 +38,7 @@
   .hero-container {
     flex-direction: column-reverse !important;
     justify-content: center !important;
-    padding: 2rem 1rem !important;
+    padding: 2rem 1.5rem !important;
     flex-wrap: wrap !important;
   }
   .hero-content {
@@ -329,4 +341,15 @@ article.fancy-list ul li {
 article.fancy-list ul li:hover {
   background: var(--accent-color);
   color: #fff;
+}
+
+/* ── Nanolog empty state ─────────────────────────────── */
+.nanolog-empty {
+  list-style: none;
+  padding: 2rem;
+  text-align: center;
+  opacity: 0.45;
+  font-style: italic;
+  border: 1px dashed var(--accent-color);
+  border-radius: var(--rounded-corner);
 }
