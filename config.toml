@@ -1,5 +1,5 @@
 title = "whysooraj's Portfolio"
-base_url = "https://whysooraj.fun/"
+base_url = "https://blog.sooraj.fun/"
 description = "Portfolio showcasing projects and research."
 theme = "axetrine"
 compile_sass = true
