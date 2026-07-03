@@ -7,7 +7,6 @@ description = "I built a lightweight local proxy called CodeWeaver that translat
 tags = ["ai", "claude", "gemini", "node", "proxy"]
 +++
 
-# How I Got Claude Code Running on My Gemini Subscription (Without Any API Keys)
 
 **TL;DR:** I built a lightweight local proxy called [CodeWeaver](https://github.com/whysooraj/CodeWeaver) that translates Claude Code's Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.
 
