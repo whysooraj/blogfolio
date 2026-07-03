@@ -2,6 +2,6 @@
 title = "Blog"
 render = true
 transparent = true
-template = "section.html"
+template = "article_list.html"
 sort_by = "date"
 +++

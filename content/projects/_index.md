@@ -2,6 +2,6 @@
 title = "Projects"
 render = true
 transparent = true
-template = "section.html"
+template = "project.html"
 sort_by = "date"
 +++
