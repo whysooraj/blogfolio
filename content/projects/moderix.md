@@ -7,5 +7,5 @@ date = "2023-01-06"
 tags = ["AI Agents", "Docker", "Hugging Face", "Trust & Safety"]
 
 [extra]
-url = "https://github.com/sai21-learn/Moderix"
+url = "https://github.com/whysooraj/Moderix"
 +++

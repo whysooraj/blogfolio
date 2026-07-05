@@ -7,5 +7,5 @@ date = "2023-01-05"
 tags = ["Python", "Next.js", "Clerk", "NLP"]
 
 [extra]
-url = "https://github.com/sai21-learn/carrer-gap-analyser"
+url = "https://github.com/whysooraj/carrer-gap-analyser"
 +++

@@ -7,5 +7,5 @@ date = "2023-01-02"
 tags = ["FastAPI", "Redis", "Celery", "Machine Learning"]
 
 [extra]
-url = "https://github.com/sai21-learn/snorlax"
+url = "https://github.com/whysooraj/snorlax"
 +++

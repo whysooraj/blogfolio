@@ -7,5 +7,5 @@ date = "2023-01-04"
 tags = ["Three.js", "Next.js", "TypeScript", "WebGL"]
 
 [extra]
-url = "https://github.com/sai21-learn/echo-in-orbits"
+url = "https://github.com/whysooraj/echo-in-orbits"
 +++
