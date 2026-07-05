@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Red Mask Base -->
+  <ellipse cx="64" cy="64" rx="56" ry="60" fill="#E50914" stroke="#000000" stroke-width="6"/>
+  
+  <!-- Web Pattern -->
+  <!-- Vertical and Horizontal Lines -->
+  <path d="M64 4 V124 M8 64 H120" stroke="#000000" stroke-width="3"/>
+  <!-- Diagonal Lines -->
+  <path d="M24 24 L104 104 M24 104 L104 24" stroke="#000000" stroke-width="3"/>
+  
+  <!-- Concentric Web Loops -->
+  <!-- Inner Loop -->
+  <path d="M64 34 Q79 49 94 64 Q79 79 64 94 Q49 79 34 64 Q49 49 64 34 Z" fill="none" stroke="#000000" stroke-width="2.5"/>
+  <!-- Outer Loop -->
+  <path d="M64 16 Q89 40 112 64 Q89 88 64 112 Q40 88 16 64 Q40 40 64 16 Z" fill="none" stroke="#000000" stroke-width="2.5"/>
+
+  <!-- Spidey Eyes (White with thick black borders) -->
+  <!-- Left Eye -->
+  <path d="M 60 62 
+           C 54 48, 38 42, 22 48 
+           C 20 60, 24 74, 40 82 
+           C 52 88, 58 74, 60 62 Z" 
+        fill="#FFFFFF" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
+        
+  <!-- Right Eye -->
+  <path d="M 68 62 
+           C 74 48, 90 42, 106 48 
+           C 108 60, 104 74, 88 82 
+           C 76 88, 70 74, 68 62 Z" 
+        fill="#FFFFFF" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
+</svg>

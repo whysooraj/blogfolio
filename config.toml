@@ -21,7 +21,7 @@ source_url = "https://github.com/whysooraj"
 styles = ["custom.css"]
 
 [extra.meta]
-favicon = "S"
+favicon = "favicon.svg"
 apple_touch_icon = "images/avatar.jpg"
 
 [extra.nav]
