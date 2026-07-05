@@ -5,11 +5,11 @@ insert_anchor_links = "left"
 no_header = true
 scripts = ["js/home.js"]
 socials = [
-  { url = "https://github.com/whysooraj", name = "GitHub", icon = "https://simpleicons.org/icons/github.svg" },
-  { url = "https://linkedin.com/in/whysooraj", name = "LinkedIn", icon = "https://simpleicons.org/icons/linkedin.svg" }
+  { url = "https://github.com/whysooraj", name = "GitHub", icon = "https://unpkg.com/simple-icons@13.0.0/icons/github.svg" },
+  { url = "https://linkedin.com/in/whysooraj", name = "LinkedIn", icon = "https://unpkg.com/simple-icons@13.0.0/icons/linkedin.svg" }
 ]
 contacts = [
-  { url = "mailto:contact@whysooraj.fun", name = "Email", icon = "https://simpleicons.org/icons/gmail.svg" }
+  { url = "mailto:contact@whysooraj.fun", name = "Email", icon = "https://unpkg.com/simple-icons@13.0.0/icons/gmail.svg" }
 ]
 +++
 
@@ -41,7 +41,7 @@ I create software, simulate physics, and build tools.
 <div class="portfolio-grid">
 <div class="portfolio-column">
 <article>
-<img src="images/banner_nebula.jpg" alt="Space Nebula Banner">
+<img src="/images/banner_nebula.jpg" alt="Space Nebula Banner">
 <h3>About Me</h3>
 <p>I'm from Vizag, India. I've always been drawn to technology and science.</p>
 <p><strong>I am {{ age() }} years old.</strong></p>
