@@ -1,11 +1,11 @@
 +++
-title = "Amphan"
-description = "A tracking and analysis system dedicated to disaster management and weather patterns."
+title = "Amphan Quantum"
+description = "AI-powered decision support system leveraging Quantum Approximate Optimization Algorithms (QAOA) to solve complex cyclone evacuation routing."
 date = "2023-01-01"
 
 [taxonomies]
-tags = ["JavaScript", "APIs", "Maps"]
+tags = ["Quantum", "FastAPI", "React", "Optimization"]
 
 [extra]
-url = "https://github.com/whysooraj/Amphan"
+url = "https://github.com/sai21-learn/Amphan"
 +++

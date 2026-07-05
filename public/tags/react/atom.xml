@@ -8,7 +8,7 @@
     <updated>2023-01-01T00:00:00+00:00</updated>
     <id>https://blog.sooraj.fun/tags/react/atom.xml</id>
     <entry xml:lang="en">
-        <title>Career Gap Analyser</title>
+        <title>Amphan Quantum</title>
         <published>2023-01-01T00:00:00+00:00</published>
         <updated>2023-01-01T00:00:00+00:00</updated>
         
@@ -20,67 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/carrer-gap-analyser/"/>
-        <id>https://blog.sooraj.fun/projects/carrer-gap-analyser/</id>
+        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/amphan/"/>
+        <id>https://blog.sooraj.fun/projects/amphan/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/carrer-gap-analyser/"></content>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>focusfactory</title>
-        <published>2023-01-01T00:00:00+00:00</published>
-        <updated>2023-01-01T00:00:00+00:00</updated>
-        
-        <author>
-          <name>
-            
-              Unknown
-            
-          </name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/focusfactory/"/>
-        <id>https://blog.sooraj.fun/projects/focusfactory/</id>
-        
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/focusfactory/"></content>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>Moderix</title>
-        <published>2023-01-01T00:00:00+00:00</published>
-        <updated>2023-01-01T00:00:00+00:00</updated>
-        
-        <author>
-          <name>
-            
-              Unknown
-            
-          </name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/moderix/"/>
-        <id>https://blog.sooraj.fun/projects/moderix/</id>
-        
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/moderix/"></content>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>portfolio</title>
-        <published>2023-01-01T00:00:00+00:00</published>
-        <updated>2023-01-01T00:00:00+00:00</updated>
-        
-        <author>
-          <name>
-            
-              Unknown
-            
-          </name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/portfolio/"/>
-        <id>https://blog.sooraj.fun/projects/portfolio/</id>
-        
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/portfolio/"></content>
+        <content type="html" xml:base="https://blog.sooraj.fun/projects/amphan/"></content>
         
     </entry>
 </feed>

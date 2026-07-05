@@ -29,7 +29,7 @@ jobs:
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --root-dir static --exclude "linkedin.com" --exclude "github.com/whysooraj/portfolio" --accept "200..=299,999" "content/**/*.md"
+          args: --verbose --no-progress --root-dir static --exclude "linkedin.com" --accept "200..=299,999" "content/**/*.md"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
