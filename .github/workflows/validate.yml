@@ -1,24 +1,73 @@
-name: Validate Blog
+name: Validate and Optimize Blog
 
 on:
   push:
-    branches-ignore:
+    branches:
       - main
   pull_request:
     branches:
       - main
 
 jobs:
-  build-check:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
 
+      # 1. Draft Guard (Prevent drafts from merging to main)
+      - name: Draft Guard
+        if: github.ref == 'refs/heads/main' || github.base_ref == 'main'
+        run: |
+          if grep -r -q "draft = true" content/; then
+            echo "::error::Active drafts found in content directory. Remove 'draft = true' before deploying to main."
+            grep -r "draft = true" content/
+            exit 1
+          fi
+
+      # 2. Lychee Link Checker (Check for broken links)
+      - name: Link Checker
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress "content/**/*.md"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # 3. Zola Build
       - name: Install Zola
         run: |
           sudo snap install zola --classic
 
-      - name: Test Zola Build
+      - name: Build Site
         run: |
           zola build
+
+      # 4. Lighthouse Audit (Audit built static files in public/)
+      - name: Lighthouse Audit
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            http://localhost:8080/
+            http://localhost:8080/blog/
+          uploadArtifacts: true
+          temporaryPublicStorage: true
+          runs: 3
+          serverBaseDir: ./public
+          # Note: Treosh runner will start a static server serving serverBaseDir on port 8080 automatically
+
+  # 5. Image Compression (Runs on Pull Requests to auto-compress images)
+  compress-images:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Compress Images
+        uses: calibreapp/image-actions@main
+        with:
+          githubToken: ${{ secrets.GITHUB_TOKEN }}
+          # Auto-commit compressed images back to the PR branch
+          ignorePaths: 'node_modules/**'
