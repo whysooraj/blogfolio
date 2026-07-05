@@ -25,7 +25,7 @@
         <lastmod>2023-01-01</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/cli-stash/</loc>
+        <loc>https://blog.sooraj.fun/projects/carrer-gap-analyser/</loc>
         <lastmod>2023-01-05</lastmod>
     </url>
     <url>
@@ -33,12 +33,12 @@
         <lastmod>2023-01-04</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/snorlax/</loc>
-        <lastmod>2023-01-02</lastmod>
+        <loc>https://blog.sooraj.fun/projects/moderix/</loc>
+        <lastmod>2023-01-06</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/tide-island/</loc>
-        <lastmod>2023-01-03</lastmod>
+        <loc>https://blog.sooraj.fun/projects/snorlax/</loc>
+        <lastmod>2023-01-02</lastmod>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/</loc>
@@ -48,6 +48,12 @@
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/agentic-coding/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/ai-agents/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/ai-agents/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/ai/</loc>
@@ -62,12 +68,6 @@
         <loc>https://blog.sooraj.fun/tags/benchmarks/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/c/</loc>
-    </url>
-    <url>
-        <loc>https://blog.sooraj.fun/tags/c/page/1/</loc>
-    </url>
-    <url>
         <loc>https://blog.sooraj.fun/tags/celery/</loc>
     </url>
     <url>
@@ -80,10 +80,16 @@
         <loc>https://blog.sooraj.fun/tags/claude/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/cli/</loc>
+        <loc>https://blog.sooraj.fun/tags/clerk/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/cli/page/1/</loc>
+        <loc>https://blog.sooraj.fun/tags/clerk/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/docker/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/docker/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/fastapi/</loc>
@@ -98,22 +104,10 @@
         <loc>https://blog.sooraj.fun/tags/gemini/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/go/</loc>
+        <loc>https://blog.sooraj.fun/tags/hugging-face/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/go/page/1/</loc>
-    </url>
-    <url>
-        <loc>https://blog.sooraj.fun/tags/hyprland/</loc>
-    </url>
-    <url>
-        <loc>https://blog.sooraj.fun/tags/hyprland/page/1/</loc>
-    </url>
-    <url>
-        <loc>https://blog.sooraj.fun/tags/linux/</loc>
-    </url>
-    <url>
-        <loc>https://blog.sooraj.fun/tags/linux/page/1/</loc>
+        <loc>https://blog.sooraj.fun/tags/hugging-face/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/llm/</loc>
@@ -134,6 +128,12 @@
         <loc>https://blog.sooraj.fun/tags/next-js/page/1/</loc>
     </url>
     <url>
+        <loc>https://blog.sooraj.fun/tags/nlp/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/nlp/page/1/</loc>
+    </url>
+    <url>
         <loc>https://blog.sooraj.fun/tags/node/</loc>
     </url>
     <url>
@@ -152,10 +152,10 @@
         <loc>https://blog.sooraj.fun/tags/proxy/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/qml/</loc>
+        <loc>https://blog.sooraj.fun/tags/python/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/qml/page/1/</loc>
+        <loc>https://blog.sooraj.fun/tags/python/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/quantum/</loc>
@@ -176,22 +176,16 @@
         <loc>https://blog.sooraj.fun/tags/redis/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/shell/</loc>
-    </url>
-    <url>
-        <loc>https://blog.sooraj.fun/tags/shell/page/1/</loc>
-    </url>
-    <url>
         <loc>https://blog.sooraj.fun/tags/three-js/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/three-js/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/tui/</loc>
+        <loc>https://blog.sooraj.fun/tags/trust-safety/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/tui/page/1/</loc>
+        <loc>https://blog.sooraj.fun/tags/trust-safety/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/typescript/</loc>
