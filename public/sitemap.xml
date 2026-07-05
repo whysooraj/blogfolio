@@ -7,6 +7,14 @@
         <loc>https://blog.sooraj.fun/blog/</loc>
     </url>
     <url>
+        <loc>https://blog.sooraj.fun/blog/codeweaver-launch/</loc>
+        <lastmod>2024-07-04</lastmod>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/</loc>
+        <lastmod>2026-07-05</lastmod>
+    </url>
+    <url>
         <loc>https://blog.sooraj.fun/nanolog/</loc>
     </url>
     <url>
@@ -36,6 +44,12 @@
         <loc>https://blog.sooraj.fun/tags/</loc>
     </url>
     <url>
+        <loc>https://blog.sooraj.fun/tags/agentic-coding/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/agentic-coding/page/1/</loc>
+    </url>
+    <url>
         <loc>https://blog.sooraj.fun/tags/ai/</loc>
     </url>
     <url>
@@ -48,16 +62,40 @@
         <loc>https://blog.sooraj.fun/tags/apis/page/1/</loc>
     </url>
     <url>
+        <loc>https://blog.sooraj.fun/tags/benchmarks/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/benchmarks/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/claude/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/claude/page/1/</loc>
+    </url>
+    <url>
         <loc>https://blog.sooraj.fun/tags/data-analysis/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/data-analysis/page/1/</loc>
     </url>
     <url>
+        <loc>https://blog.sooraj.fun/tags/gemini/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/gemini/page/1/</loc>
+    </url>
+    <url>
         <loc>https://blog.sooraj.fun/tags/javascript/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/javascript/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/llm/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/llm/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/maps/</loc>
@@ -70,6 +108,18 @@
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/node-js/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/node/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/node/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/proxy/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/proxy/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/python/</loc>
@@ -88,6 +138,12 @@
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/typescript/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/vibethinker/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/vibethinker/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/vite/</loc>
