@@ -35,8 +35,9 @@ jobs:
 
       # 3. Zola Build
       - name: Install Zola
-        run: |
-          sudo snap install zola --classic
+        uses: taiki-e/install-action@v2
+        with:
+          tool: zola
 
       - name: Build Site
         run: |
