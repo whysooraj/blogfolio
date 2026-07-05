@@ -17,7 +17,7 @@ Yet, when integrated into autonomous agentic coding frameworks (such as SWE-benc
 
 VibeThinker:3B was optimized using a post-training pipeline based on the **"Spectrum-to-Signal" principle**, aligning with the **Parametric Compression-Coverage Hypothesis**. This hypothesis posits that verifiable reasoning (stemming from mathematics and strict code syntax) is highly compressible because its state space is bounded and mathematically verifiable.
 
-![VibeThinker:3B Benchmarks Comparison](/images/vibethinker_benchmarks.jpg)
+![VibeThinker:3B Benchmarks Comparison](/images/vibethinker_benchmarks.png)
 
 The model achieves exceptional results in isolated logical environments:
 *   **AIME26:** **94.3%** accuracy under test-time scaling configurations, competing directly with GPT-4o and Claude 3.5 Sonnet.

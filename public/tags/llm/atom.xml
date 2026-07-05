@@ -28,7 +28,7 @@
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;benchmarks-redefining-efficiency-in-closed-world-logic&quot;&gt;Benchmarks: Redefining Efficiency in Closed-World Logic&lt;&#x2F;h2&gt;
 &lt;p&gt;VibeThinker:3B was optimized using a post-training pipeline based on the &lt;strong&gt;&quot;Spectrum-to-Signal&quot; principle&lt;&#x2F;strong&gt;, aligning with the &lt;strong&gt;Parametric Compression-Coverage Hypothesis&lt;&#x2F;strong&gt;. This hypothesis posits that verifiable reasoning (stemming from mathematics and strict code syntax) is highly compressible because its state space is bounded and mathematically verifiable.&lt;&#x2F;p&gt;
-&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;vibethinker_benchmarks.jpg&quot; alt=&quot;VibeThinker:3B Benchmarks Comparison&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;vibethinker_benchmarks.png&quot; alt=&quot;VibeThinker:3B Benchmarks Comparison&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
 &lt;p&gt;The model achieves exceptional results in isolated logical environments:&lt;&#x2F;p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AIME26:&lt;&#x2F;strong&gt; &lt;strong&gt;94.3%&lt;&#x2F;strong&gt; accuracy under test-time scaling configurations, competing directly with GPT-4o and Claude 3.5 Sonnet.&lt;&#x2F;li&gt;
