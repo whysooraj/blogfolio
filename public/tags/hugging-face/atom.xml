@@ -5,12 +5,12 @@
     <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/hugging-face/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2023-01-06T00:00:00+00:00</updated>
+    <updated>2026-04-04T00:00:00+00:00</updated>
     <id>https://blog.sooraj.fun/tags/hugging-face/atom.xml</id>
     <entry xml:lang="en">
         <title>Moderix</title>
-        <published>2023-01-06T00:00:00+00:00</published>
-        <updated>2023-01-06T00:00:00+00:00</updated>
+        <published>2026-04-04T00:00:00+00:00</published>
+        <updated>2026-04-04T00:00:00+00:00</updated>
         
         <author>
           <name>
@@ -23,7 +23,23 @@
         <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/moderix/"/>
         <id>https://blog.sooraj.fun/projects/moderix/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/moderix/"></content>
+        <content type="html" xml:base="https://blog.sooraj.fun/projects/moderix/">&lt;p&gt;Autonomous AI agents for scalable Trust &amp;amp; Safety content moderation in OpenEnv environments, featuring high-performance routing.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;Built for the Meta x Scaler x PyTorch hackathon. We set out to solve the massive scaling challenges of content moderation by creating autonomous trust and safety agents that run locally.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Implements specialized moderation routing agents built on PyTorch.&lt;&#x2F;li&gt;
+&lt;li&gt;Packages local inference environments cleanly inside &lt;strong&gt;Docker&lt;&#x2F;strong&gt; containers.&lt;&#x2F;li&gt;
+&lt;li&gt;Orchestrates multi-agent handoffs for text and visual content evaluation.&lt;&#x2F;li&gt;
+&lt;li&gt;Serves low-latency agent models deployed on &lt;strong&gt;Hugging Face Spaces&lt;&#x2F;strong&gt;.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;what-happened&quot;&gt;What happened&lt;&#x2F;h3&gt;
+&lt;p&gt;We wrote the entire codebase in an intense 5-day hackathon sprint. Near the deadline, we ran our test suite of 26 test cases: 23 failed, and only 3 passed. It was a chaotic, eye-opening experience. We debugged until the final hours, learned a massive amount about agent stability, and managed to get the system operational.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
+&lt;p&gt;I&#x27;d move the agent routing decision matrix from rules-based weights to a lightweight, fine-tuned classification model to handle nuanced semantic contexts more dynamically.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;Moderix&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+</content>
         
     </entry>
 </feed>
