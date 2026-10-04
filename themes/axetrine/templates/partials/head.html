@@ -209,6 +209,7 @@
 
 	{%- if not config.extra.debug.no_styles %}
 		{%- for style in styles %}
+			<link rel="preload" as="style" href="{{ get_url(path=style, cachebust=true) | safe }}" />
 			<link type="text/css" rel="stylesheet" href="{{ get_url(path=style, cachebust=true) | safe }}" />
 		{%- endfor %}
 
