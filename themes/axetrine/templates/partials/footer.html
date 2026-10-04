@@ -21,7 +21,8 @@
       <p>
         {%- set zola_link = '<a class="link external" href="https://www.getzola.org" rel="' ~ rel_attributes ~ '">Zola</a>' -%}
         {%- set ametrine_link = '<a class="link external" href="https://codeberg.org/Axenide/Axetrine" rel="' ~ rel_attributes ~ '">Axetrine</a>' -%}
-        {{ macros_translate::translate(key="powered_by", default="Powered by $ZOLA and $AMETRINE", language_strings=language_strings) | replace(from="$ZOLA", to=zola_link) | replace(from="$AMETRINE", to=ametrine_link) | safe }}
+        {% set powered_by_raw = macros_translate::translate(key="powered_by", default="Powered by $ZOLA and $AMETRINE", language_strings=language_strings) %}
+        {{ powered_by_raw | replace(from="$ZOLA", to=zola_link) | replace(from="$AMETRINE", to=ametrine_link) | safe }}
       </p>
     {%- endif %}
 

@@ -2,7 +2,8 @@
 {% import "macros/translate.html" as macros_translate %}
 {% import "macros/link.html" as macros_link %}
 {% import "macros/icon.html" as macros_icon %}
-{% set rel_attributes = macros_rel_attributes::rel_attributes() | trim %}
+{% set rel_attr_raw = macros_rel_attributes::rel_attributes() %}
+{% set rel_attributes = rel_attr_raw | trim %}
 
 {# Load the internationalisation data for the current language from
 the .toml files in the user's "/i18n" folder, falling back to the theme's.

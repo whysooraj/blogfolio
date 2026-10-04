@@ -7,7 +7,11 @@
 <h1>{{ term.name }}</h1>
 
 {%- set matched_category = categories | filter(attribute="name", value=term.name) | first -%}
-{%- set category_description = matched_category.description | default(value=macros_translate::translate(key="categories", default="There's no info on this category.", language_strings=language_strings)) -%}
+{%- if matched_category and matched_category.description -%}
+  {%- set category_description = matched_category.description -%}
+{%- else -%}
+  {%- set category_description = macros_translate::translate(key="categories", default="There's no info on this category.", language_strings=language_strings) -%}
+{%- endif -%}
 {{ category_description | markdown | safe }}
 
 <p>
