@@ -50,17 +50,31 @@
   }
 }
 
+/* ── Desktop Main Content Width & Margin Fix ─────────── */
+@media (min-width: 1024px) {
+  #main-content {
+    max-width: 1150px !important;
+    width: 100% !important;
+    padding-inline: 2rem !important;
+    box-sizing: border-box !important;
+  }
+}
+
 /* ── Grid Layout ─────────────────────────────────────── */
 .portfolio-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
   margin-block-start: 2rem;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 @media (min-width: 768px) {
   .portfolio-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -68,6 +82,8 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 #main-content .portfolio-column article {
@@ -77,6 +93,10 @@
   border-radius: var(--rounded-corner);
   padding: 1rem;
   break-inside: avoid;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 #main-content .portfolio-column article > :first-child {
