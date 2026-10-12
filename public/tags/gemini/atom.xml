@@ -23,7 +23,7 @@
         <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/blog/codeweaver-launch/"/>
         <id>https://blog.sooraj.fun/blog/codeweaver-launch/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.sooraj.fun/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-problem&quot;&gt;The Problem&lt;&#x2F;h2&gt;
 &lt;p&gt;If you&#x27;re a developer working with AI coding agents, you&#x27;ve probably noticed a split in the ecosystem:&lt;&#x2F;p&gt;
@@ -58,7 +58,7 @@ tool_result     ──&amp;gt;  functionResponse { name, response }
 &lt;p&gt;Claude Code expects Server-Sent Events (SSE) with a specific event structure:&lt;&#x2F;p&gt;
 &lt;pre&gt;&lt;code&gt;event: message_start
 event: content_block_start
-event: content_block_delta    (text_delta &#x2F; input_json_delta)
+event: content_block_delta    (text_delta &amp;#x2F; input_json_delta)
 event: content_block_stop
 event: message_delta
 event: message_stop
@@ -114,14 +114,14 @@ event: message_stop
 &lt;&#x2F;ul&gt;
 &lt;p&gt;The vision is to make Claude Code a universal frontend for any AI model backend.&lt;&#x2F;p&gt;
 &lt;h2 id=&quot;try-it&quot;&gt;Try It&lt;&#x2F;h2&gt;
-&lt;pre&gt;&lt;code data-lang=&quot;bash&quot;&gt;curl -fsSL https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;whysooraj&#x2F;CodeWeaver&#x2F;main&#x2F;claude-gemini-proxy&#x2F;install.sh | bash
+&lt;pre data-lang=&quot;bash&quot; class=&quot;language-bash &quot;&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;curl -fsSL https:&amp;#x2F;&amp;#x2F;raw.githubusercontent.com&amp;#x2F;whysooraj&amp;#x2F;CodeWeaver&amp;#x2F;main&amp;#x2F;claude-gemini-proxy&amp;#x2F;install.sh | bash
 codeweaver --login
 codeweaver
 claude
 &lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
 &lt;p&gt;Or clone and run manually:&lt;&#x2F;p&gt;
-&lt;pre&gt;&lt;code data-lang=&quot;bash&quot;&gt;git clone https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver.git
-cd CodeWeaver&#x2F;claude-gemini-proxy
+&lt;pre data-lang=&quot;bash&quot; class=&quot;language-bash &quot;&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;git clone https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;whysooraj&amp;#x2F;CodeWeaver.git
+cd CodeWeaver&amp;#x2F;claude-gemini-proxy
 node proxy.js --login
 node proxy.js
 claude
@@ -131,7 +131,7 @@ claude
 &lt;p&gt;&lt;em&gt;CodeWeaver is open source under MIT. Contributions, issues, and feature requests are welcome!&lt;&#x2F;em&gt;&lt;&#x2F;p&gt;
 &lt;p&gt;&lt;strong&gt;Links:&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
 &lt;ul&gt;
-&lt;li&gt;GitHub: &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;github.com&#x2F;whysooraj&#x2F;CodeWeaver&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;GitHub: &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;github.com&#x2F;whysooraj&#x2F;CodeWeaver&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
 &lt;li&gt;Install: One-liner above or clone the repo&lt;&#x2F;li&gt;
 &lt;&#x2F;ul&gt;
 &lt;hr &#x2F;&gt;

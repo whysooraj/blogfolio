@@ -48,6 +48,13 @@
   .retro-avatar-container {
     margin-left: 0;
   }
+  .retro-word {
+    font-size: clamp(2rem, 10.5vw, 3.5rem) !important;
+    max-width: 100% !important;
+  }
+  .scroll-indicator {
+    display: none !important;
+  }
 }
 
 /* ── Grid Layout ─────────────────────────────────────── */

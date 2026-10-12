@@ -38,7 +38,7 @@
 &lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
 &lt;p&gt;If I did this again, I would swap DBSCAN for an incremental clustering algorithm to handle real-time streaming logs without periodically rebuilding the full vector database space.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;snorlax&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;snorlax&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
 </content>
         
     </entry>
@@ -73,7 +73,7 @@
 &lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
 &lt;p&gt;Currently, the QUBO matrix scales quadratically with graph nodes. I&#x27;d implement graph decomposition beforehand so we can run the algorithm on actual coastal cities without melting local classical simulators.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;Amphan&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;Amphan&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
 </content>
         
     </entry>
