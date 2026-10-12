@@ -5,8 +5,43 @@
     <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-10-04T00:00:00+00:00</updated>
+    <updated>2026-10-05T00:00:00+00:00</updated>
     <id>https://blog.sooraj.fun/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Laya Auto File Organizer</title>
+        <published>2026-10-05T00:00:00+00:00</published>
+        <updated>2026-10-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/laya-file-organizer/"/>
+        <id>https://blog.sooraj.fun/projects/laya-file-organizer/</id>
+        
+        <content type="html" xml:base="https://blog.sooraj.fun/projects/laya-file-organizer/">&lt;p&gt;Sub-35ms local AI file organizer powered by Laya non-autoregressive System 1 decision engine without cloud API latency or token cost.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;Organizing cluttered download folders with cloud LLMs is slow, expensive, and leaks private file paths to remote APIs. Traditional regex scripts are too rigid to understand diverse naming schemes. I wanted an instant, zero-cloud tool that runs locally and categorizes files in a fraction of a second.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Extracts file metadata (extension, name, size) and the initial 1KB text snippet from document files.&lt;&#x2F;li&gt;
+&lt;li&gt;Queries Laya&#x27;s non-autoregressive System 1 engine in a single sub-35ms forward pass for category choice and junk status.&lt;&#x2F;li&gt;
+&lt;li&gt;Sorts files into 12 structured categories (Documents, Code, Financial, Data, Images, Archives, etc.).&lt;&#x2F;li&gt;
+&lt;li&gt;Includes safety guards: duplicate suffixing (`_dup`), fallback thresholds (&amp;lt; 0.50 confidence to `Uncertain&#x2F;`), and full dry-run preview mode.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;what-happened&quot;&gt;What happened&lt;&#x2F;h3&gt;
+&lt;p&gt;Tested it against messy desktop and downloads folders containing hundreds of mixed files. Replacing autoregressive token generation with Laya&#x27;s parallel decision heads eliminated all cloud latency while keeping classification accuracy high.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
+&lt;p&gt;I&#x27;d add a background filesystem watcher (inotify daemon) so newly downloaded files sort automatically without requiring manual CLI invocation.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Why I&#x27;m Ditching LLMs for System 1 Decision Engines (Jev, Laya &amp; Building an Instant File Organizer)</title>
         <published>2026-10-04T00:00:00+00:00</published>
@@ -81,6 +116,111 @@ Files Moved &amp;lt;── Sorted Category &amp;amp; Junk Check &amp;lt;──�
 &lt;li&gt;📦 &lt;strong&gt;Project&lt;&#x2F;strong&gt;: &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;whysooraj&#x2F;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
 &lt;li&gt;⚙️ &lt;strong&gt;Laya Engine&lt;&#x2F;strong&gt;: &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;NandhaKishorM&#x2F;laya&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
 &lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Quanevac</title>
+        <published>2026-09-04T00:00:00+00:00</published>
+        <updated>2026-09-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/quanevac/"/>
+        <id>https://blog.sooraj.fun/projects/quanevac/</id>
+        
+        <content type="html" xml:base="https://blog.sooraj.fun/projects/quanevac/">&lt;p&gt;Quantum-enhanced evacuation routing system integrating PyTorch LSTM flood prediction, Qiskit QAOA &#x2F; IBM Quantum hardware, and OSRM real road mapping.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;Severe coastal cyclones disrupt critical transit networks within hours. Classical heuristic routers struggle to assign congestion-free escape routes when storm surges submerge arterial highways. Quanevac couples temporal deep learning flood forecasts with quantum combinatorial optimization.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Implements a &lt;strong&gt;PyTorch LSTM&lt;&#x2F;strong&gt; risk model predicting road segment inundation probabilities across 3 timesteps ($T=0\text{h}$, $T+12\text{h}$, $T+24\text{h}$).&lt;&#x2F;li&gt;
+&lt;li&gt;Formulates congestion-aware route assignment into a Quadratic Unconstrained Binary Optimization (QUBO) problem.&lt;&#x2F;li&gt;
+&lt;li&gt;Executes variational circuits using &lt;strong&gt;QAOA&lt;&#x2F;strong&gt; via Qiskit Aer simulators or real &lt;strong&gt;IBM Quantum&lt;&#x2F;strong&gt; hardware via `qiskit-ibm-runtime`.&lt;&#x2F;li&gt;
+&lt;li&gt;Traces real driving geometry via &lt;strong&gt;OSRM&lt;&#x2F;strong&gt; and visualizes evacuation corridors on dark-mode interactive maps with live storm track manipulation.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;what-happened&quot;&gt;What happened&lt;&#x2F;h3&gt;
+&lt;p&gt;Expanded from an early hackathon prototype into a full end-to-end framework featuring real highway polylines, classical baseline fallbacks, and real QPU dispatch. Handling quantum execution latency while keeping the map interactive required careful asynchronous worker queuing.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
+&lt;p&gt;I&#x27;d ingest live Doppler radar weather telemetry directly into the LSTM tensor pipeline to trigger automatic dynamic re-routing during active storm landfall.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;Quanevac&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>CodeWeaver</title>
+        <published>2026-07-18T00:00:00+00:00</published>
+        <updated>2026-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/codeweaver/"/>
+        <id>https://blog.sooraj.fun/projects/codeweaver/</id>
+        
+        <content type="html" xml:base="https://blog.sooraj.fun/projects/codeweaver/">&lt;p&gt;Lightweight, zero-dependency local proxy bridging Claude Code Anthropic API calls to Gemini CLI Google OAuth sessions.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;Claude Code is a fast CLI tool for terminal coding, but Anthropic API token costs add up quickly during extended refactoring sessions. Google OAuth sessions provide generous daily quotas for personal development. CodeWeaver translates protocol formats in flight so Claude Code connects directly to Gemini models.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Listens locally on port 8099 with zero external npm dependencies using native Node.js `http` and `crypto`.&lt;&#x2F;li&gt;
+&lt;li&gt;Reads session credentials from `~&#x2F;.pi&#x2F;agent&#x2F;auth.json` and auto-refreshes Google OAuth tokens.&lt;&#x2F;li&gt;
+&lt;li&gt;Translates Anthropic Messages API payloads, tools, and system prompts into Google Generative Language format in flight.&lt;&#x2F;li&gt;
+&lt;li&gt;Handles quota resilience: automatically fails over overflowing requests from Pro models to Flash when rate limits are approached.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;what-happened&quot;&gt;What happened&lt;&#x2F;h3&gt;
+&lt;p&gt;Replaced heavy containerized proxy setups with a single script that boots in 15ms. Ran end-to-end coding loops across complex repositories without hitting Anthropic billing caps.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
+&lt;p&gt;I&#x27;d implement streaming response pass-through for tool calls to reduce perceived latency on large file edits.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>besynx</title>
+        <published>2026-07-17T00:00:00+00:00</published>
+        <updated>2026-07-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/besynx/"/>
+        <id>https://blog.sooraj.fun/projects/besynx/</id>
+        
+        <content type="html" xml:base="https://blog.sooraj.fun/projects/besynx/">&lt;p&gt;Secure, local-first, peer-to-peer browser history and cookie synchronization service powered by Rust, SQLite, and WebExtensions.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;Modern browsers isolate history and session credentials into separate silos, while cloud sync tools transmit unencrypted or centralized browsing data to third-party servers. besynx provides private, zero-cloud synchronization directly between local browsers and trusted devices.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Runs a lightweight background daemon written in &lt;strong&gt;Rust&lt;&#x2F;strong&gt; backed by a local &lt;strong&gt;SQLite&lt;&#x2F;strong&gt; database with locked filesystem permissions (`0600`).&lt;&#x2F;li&gt;
+&lt;li&gt;Couples with Manifest-V3 browser extensions for Chromium and Firefox featuring offline visit event queues.&lt;&#x2F;li&gt;
+&lt;li&gt;Synchronizes cookies bidirectionally with anti-loop protection and strict Origin header validation to prevent Cross-Site WebSocket Hijacking (CSWSH).&lt;&#x2F;li&gt;
+&lt;li&gt;Authenticates remote peer daemons using mutual &lt;strong&gt;Ed25519&lt;&#x2F;strong&gt; cryptographic identity keypairs.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;what-happened&quot;&gt;What happened&lt;&#x2F;h3&gt;
+&lt;p&gt;Preventing infinite cookie feedback loops between Firefox and Chromium required careful timestamp and domain debouncing. Once stabilized, switching between browsers kept session logins active without touching the cloud.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
+&lt;p&gt;I&#x27;d add local mDNS peer discovery and WireGuard tunnel integration so mobile Firefox instances on Android sync seamlessly over local Wi-Fi.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;besynx&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
 </content>
         
     </entry>
