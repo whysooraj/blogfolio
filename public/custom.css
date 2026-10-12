@@ -35,11 +35,17 @@
 }
 
 @media (max-width: 768px) {
+  .hero-wrapper.snap-section {
+    min-height: auto !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 2rem !important;
+  }
   .hero-container {
     flex-direction: column-reverse !important;
     justify-content: center !important;
-    padding: 2rem 1.5rem !important;
+    padding: 1rem 1rem !important;
     flex-wrap: wrap !important;
+    gap: 1.25rem !important;
   }
   .hero-content {
     text-align: center !important;
@@ -47,6 +53,17 @@
   }
   .retro-avatar-container {
     margin-left: 0;
+  }
+  .retro-word {
+    font-size: clamp(2rem, 10.5vw, 3.5rem) !important;
+    max-width: 100% !important;
+  }
+  .scroll-indicator {
+    display: none !important;
+  }
+  #site-header {
+    background-color: var(--surface-solid, #050608) !important;
+    z-index: 1000 !important;
   }
 }
 
