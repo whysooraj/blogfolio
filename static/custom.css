@@ -73,6 +73,16 @@ html, body {
   max-width: 100vw;
 }
 
+/* ── Desktop Main Content Width & Margin Fix ─────────── */
+@media (min-width: 1024px) {
+  #main-content {
+    max-width: 1150px !important;
+    width: 100% !important;
+    padding-inline: 2rem !important;
+    box-sizing: border-box !important;
+  }
+}
+
 /* ── Grid Layout ─────────────────────────────────────── */
 .portfolio-grid {
   display: grid;
@@ -87,7 +97,7 @@ html, body {
 
 @media (min-width: 768px) {
   .portfolio-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
