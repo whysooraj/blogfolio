@@ -12,7 +12,8 @@
 
 {%- set id = page.extra.fediverse.id -%}
 
-{%- set date_locale = macros_translate::translate(key="date_locale", default="en_US", language_strings=language_strings) | replace(from="_", to="-") -%}
+{%- set date_locale_raw = macros_translate::translate(key="date_locale", default="en_US", language_strings=language_strings) -%}
+{%- set date_locale = date_locale_raw | replace(from="_", to="-") -%}
 
 <section id="comments">
   <span id="rel-attributes" hidden>{{ rel_attributes }}</span>

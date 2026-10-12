@@ -18,7 +18,11 @@
 <div class="article-list categories">
   {%- for category in terms -%}
     {%- set matched_category = categories | filter(attribute="name", value=category.name) | first -%}
-    {%- set category_description = matched_category.description | default(value=macros_translate::translate(key="category_no_info", default="There's no info on this category.", language_strings=language_strings)) -%}
+    {%- if matched_category and matched_category.description -%}
+      {%- set category_description = matched_category.description -%}
+    {%- else -%}
+      {%- set category_description = macros_translate::translate(key="category_no_info", default="There's no info on this category.", language_strings=language_strings) -%}
+    {%- endif -%}
     {%- set number_of_posts = category.page_count | int -%}
 
     <article {% if matched_category.color %}class="has-accent-color" style="{% include 'partials/accent_color.html' %}"{% endif %}>

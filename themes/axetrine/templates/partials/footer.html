@@ -21,7 +21,8 @@
       <p>
         {%- set zola_link = '<a class="link external" href="https://www.getzola.org" rel="' ~ rel_attributes ~ '">Zola</a>' -%}
         {%- set ametrine_link = '<a class="link external" href="https://codeberg.org/Axenide/Axetrine" rel="' ~ rel_attributes ~ '">Axetrine</a>' -%}
-        {{ macros_translate::translate(key="powered_by", default="Powered by $ZOLA and $AMETRINE", language_strings=language_strings) | replace(from="$ZOLA", to=zola_link) | replace(from="$AMETRINE", to=ametrine_link) | safe }}
+        {% set powered_by_raw = macros_translate::translate(key="powered_by", default="Powered by $ZOLA and $AMETRINE", language_strings=language_strings) %}
+        {{ powered_by_raw | replace(from="$ZOLA", to=zola_link) | replace(from="$AMETRINE", to=ametrine_link) | safe }}
       </p>
     {%- endif %}
 
@@ -72,12 +73,13 @@
           {{- throw(message="Footer social '" ~ link.url ~ "' is using SVG as an icon, which is deprecated. Use icon name from https://simpleicons.org instead.") -}}
         {%- endif -%}
         <li>
-          <a href="{{ link.url }}" rel="{{ rel_attributes }} me">
+          <a href="{{ link.url }}" rel="{{ rel_attributes }} me" aria-label="{{ link.name | default(value=link.icon | capitalize) }}" title="{{ link.name | default(value=link.icon | capitalize) }}">
             {%- set icon = load_data(path="icons/simple/" ~ link.icon ~ ".svg", required=false) -%}
               {% if not icon %}
                 {%- set icon = load_data(path="themes/axetrine/icons/simple/" ~ link.icon ~ ".svg", required=false) -%}
               {% endif %}
             {{- icon | safe -}}
+            <span class="visually-hidden">{{ link.name | default(value=link.icon | capitalize) }}</span>
           </a>
         </li>
       {%- endfor -%}

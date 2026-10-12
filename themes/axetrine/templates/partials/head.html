@@ -19,6 +19,31 @@
         <meta name="robots" content="noindex, follow" />
     {% endif %}
 
+	<!-- JSON-LD Structured Data for Google Indexing -->
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@type": "Person",
+	  "name": "Sooraj",
+	  "alternateName": "whysooraj",
+	  "url": "https://sooraj.fun/",
+	  "jobTitle": "Software Engineer & AI Researcher",
+	  "sameAs": [
+	    "https://github.com/whysooraj",
+	    "https://linkedin.com/in/whysooraj"
+	  ]
+	}
+	</script>
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@type": "WebSite",
+	  "name": "{{ config.title }}",
+	  "url": "{{ config.base_url | safe }}",
+	  "description": "{{ config.description }}"
+	}
+	</script>
+
 	{%- if page.extra.accent_color %}
 		{%- set theme_color = page.extra.accent_color %}
 	{%- elif section.extra.accent_color %}
@@ -184,6 +209,7 @@
 
 	{%- if not config.extra.debug.no_styles %}
 		{%- for style in styles %}
+			<link rel="preload" as="style" href="{{ get_url(path=style, cachebust=true) | safe }}" />
 			<link type="text/css" rel="stylesheet" href="{{ get_url(path=style, cachebust=true) | safe }}" />
 		{%- endfor %}
 
