@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>whysooraj&#x27;s Portfolio - Bash</title>
+    <subtitle>Portfolio showcasing projects and research.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/bash/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-10-30T00:00:00+00:00</updated>
+    <id>https://blog.sooraj.fun/tags/bash/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Agent Setup</title>
+        <published>2026-10-30T00:00:00+00:00</published>
+        <updated>2026-10-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/agent-setup/"/>
+        <id>https://blog.sooraj.fun/projects/agent-setup/</id>
+        
+        <content type="html" xml:base="https://blog.sooraj.fun/projects/agent-setup/">&lt;p&gt;Universal cross-platform installer bundling standardized AI agent skills, plugins, MCP configurations, and system rules into a one-line curl or PowerShell command.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;Setting up AI coding assistants across new machines, WSL environments, and remote instances typically requires cloning multiple repositories, manually moving skill directories, registering MCP servers, and configuring system instructions across hidden folders. I wanted a single, reproducible one-liner to bootstrap my entire agent environment in seconds.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Bundles full agent configurations across four layers:
+&lt;ul&gt;
+&lt;li&gt;Skills: Capabilities and commands deployed to `~&#x2F;.agents&#x2F;skills&#x2F;`.&lt;&#x2F;li&gt;
+&lt;li&gt;Rules: System directives and behavioral bounds in `&lt;del&gt;&#x2F;.agents&#x2F;rules&#x2F;`, `&lt;&#x2F;del&gt;&#x2F;AGENTS.md`, and `~&#x2F;GEMINI.md`.&lt;&#x2F;li&gt;
+&lt;li&gt;MCP Servers: Model Context Protocol definitions in `&lt;del&gt;&#x2F;.gemini&#x2F;antigravity-cli&#x2F;mcp&#x2F;` and `&lt;&#x2F;del&gt;&#x2F;.agents&#x2F;mcp.json`.&lt;&#x2F;li&gt;
+&lt;li&gt;Plugins: Runtime extensions in `~&#x2F;.gemini&#x2F;config&#x2F;plugins&#x2F;`.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;li&gt;Provides instant cross-platform bootstrap scripts:
+&lt;ul&gt;
+&lt;li&gt;Linux &#x2F; macOS &#x2F; Git Bash: `curl -fsSL https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;whysooraj&#x2F;agent-setup&#x2F;main&#x2F;install.sh | bash`&lt;&#x2F;li&gt;
+&lt;li&gt;Windows (PowerShell): `irm https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;whysooraj&#x2F;agent-setup&#x2F;main&#x2F;install.ps1 | iex`&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;li&gt;Automates archive retrieval, safe extraction, directory structuring, and permission management.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;what-happened&quot;&gt;What happened&lt;&#x2F;h3&gt;
+&lt;p&gt;Eliminated environment drift and manual setup overhead when switching between personal laptops, university workstations, and cloud environments. Complete agent environment initializes in under 5 seconds.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
+&lt;p&gt;I&#x27;d add selective installation flags (`--only skills`, `--skip-mcp`) and release checksum validation for zero-trust environments.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+</feed>

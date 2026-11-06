@@ -25,6 +25,10 @@
         <loc>https://blog.sooraj.fun/projects/</loc>
     </url>
     <url>
+        <loc>https://blog.sooraj.fun/projects/agent-setup/</loc>
+        <lastmod>2026-10-30</lastmod>
+    </url>
+    <url>
         <loc>https://blog.sooraj.fun/projects/amphan/</loc>
         <lastmod>2026-03-25</lastmod>
     </url>
@@ -82,6 +86,12 @@
         <loc>https://blog.sooraj.fun/tags/ai/page/1/</loc>
     </url>
     <url>
+        <loc>https://blog.sooraj.fun/tags/bash/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/bash/page/1/</loc>
+    </url>
+    <url>
         <loc>https://blog.sooraj.fun/tags/benchmarks/</loc>
     </url>
     <url>
@@ -104,6 +114,12 @@
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/clerk/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/cli/</loc>
+    </url>
+    <url>
+        <loc>https://blog.sooraj.fun/tags/cli/page/1/</loc>
     </url>
     <url>
         <loc>https://blog.sooraj.fun/tags/docker/</loc>
