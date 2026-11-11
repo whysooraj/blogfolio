@@ -37,7 +37,7 @@ links = [
 ]
 
 [extra.footer]
-copyright = "© $YEAR Sooraj"
+copyright = "© $YEAR Sooraj · [**Read the blogs here →**](/blog/) · [Projects](/projects/) · [Nanolog](/nanolog/)"
 show_powered_by = true
 show_source = true
 socials = [

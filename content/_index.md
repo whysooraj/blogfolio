@@ -147,6 +147,23 @@ I create software, simulate physics, and build tools.
 
 ---
 
+### 📝 Read the blogs here
+
+Articles, technical write-ups, and engineering notes on System 1 AI decision engines, universal agent setups, and quantum computing experiments:
+
+- **[Building an Instant Sub-35ms Local File Organizer with Laya Engine](/blog/building-sub-35ms-laya-file-organizer/)** — Zero-cloud local file triage without LLM latency or token costs.
+- **[Zero-Drift AI: Bootstrapping a Universal Agent Environment in 5 Seconds](/blog/zero-drift-universal-agent-setup/)** — Taming agent drift across Linux, macOS, and Windows with a one-line setup.
+- **[Why I'm Ditching LLMs for System 1 Decision Engines](/blog/why-im-ditching-llm-classifiers-for-laya/)** — Non-autoregressive classification with Jev & Laya.
+- **[VibeThinker-3B: Reasoning vs Agency](/blog/vibethinker-3b-reasoning-vs-agency/)** — Benchmarking compact reasoning models.
+
+<div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; margin-bottom: 1.5rem;">
+  <a class="link" href="/blog/" style="padding: 0.35rem 0.85rem; border: 1px solid var(--accent-color); border-radius: 999px; text-decoration: none; font-size: 0.85rem; font-weight: 600;">📖 All Blog Posts &rarr;</a>
+  <a class="link" href="/projects/" style="padding: 0.35rem 0.85rem; border: 1px solid var(--accent-color); border-radius: 999px; text-decoration: none; font-size: 0.85rem; font-weight: 600;">🚀 Projects</a>
+  <a class="link" href="/nanolog/" style="padding: 0.35rem 0.85rem; border: 1px solid var(--accent-color); border-radius: 999px; text-decoration: none; font-size: 0.85rem; font-weight: 600;">⚡ Nanolog</a>
+</div>
+
+---
+
 ### Online
 
 For me it's currently <time id="clock">00:00</time> <small>(IST)</small>.
