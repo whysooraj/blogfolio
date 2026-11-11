@@ -21,7 +21,7 @@ contacts = [
 
 I'm **Sooraj**, known on the Internet as **whysooraj**.
 
-Future quantum research intern, technologist and developer.
+Looking for SWE and AI roles, technologist and developer.
 I create software, simulate physics, and build tools.
 
 </div>
@@ -88,7 +88,7 @@ I create software, simulate physics, and build tools.
 </div>
 <div class="window-body">
 <p>Hello! I am Sooraj.</p>
-<p>A quantum intern who likes building web apps, playing games, and trying to unify physics with code.</p>
+<p>Looking for SWE and AI roles — I love building web apps, playing games, and engineering AI tools.</p>
 <p>Type of guy to spend 3 hours automating a 5-second task.</p>
 </div>
 </div>
