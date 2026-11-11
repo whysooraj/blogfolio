@@ -9,7 +9,7 @@ socials = [
   { url = "https://linkedin.com/in/whysooraj", name = "LinkedIn", icon = "https://unpkg.com/simple-icons@13.0.0/icons/linkedin.svg" }
 ]
 contacts = [
-  { url = "mailto:contact@whysooraj.fun", name = "Email", icon = "https://unpkg.com/simple-icons@13.0.0/icons/gmail.svg" }
+  { url = "mailto:whysooraj.official@gmail.com", name = "Email", icon = "https://unpkg.com/simple-icons@13.0.0/icons/gmail.svg" }
 ]
 +++
 
