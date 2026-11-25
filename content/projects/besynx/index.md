@@ -8,6 +8,7 @@ tags = ["Rust", "P2P", "SQLite", "Security"]
 
 [extra]
 url = "https://github.com/whysooraj/besynx"
+banner = "banner.png"
 +++
 
 Secure, local-first, peer-to-peer browser history and cookie synchronization service powered by Rust, SQLite, and WebExtensions.

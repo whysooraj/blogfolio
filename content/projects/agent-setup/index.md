@@ -8,6 +8,7 @@ tags = ["AI Agents", "CLI", "Bash", "Open Source"]
 
 [extra]
 url = "https://github.com/whysooraj/agent-setup"
+banner = "banner.png"
 +++
 
 Universal cross-platform installer bundling standardized AI agent skills, plugins, MCP configurations, and system rules into a one-line curl or PowerShell command.

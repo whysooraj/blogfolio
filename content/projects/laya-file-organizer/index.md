@@ -8,6 +8,7 @@ tags = ["Python", "Machine Learning", "Open Source", "Laya"]
 
 [extra]
 url = "https://github.com/whysooraj/laya-file-organizer"
+banner = "banner.png"
 +++
 
 Sub-35ms local AI file organizer powered by Laya non-autoregressive System 1 decision engine without cloud API latency or token cost.
@@ -28,4 +29,4 @@ Tested it against messy desktop and downloads folders containing hundreds of mix
 I'd add a background filesystem watcher (inotify daemon) so newly downloaded files sort automatically without requiring manual CLI invocation.
 
 ### Links
-[GitHub](https://github.com/whysooraj/laya-file-organizer)
+[GitHub](https://github.com/whysooraj/laya-file-organizer) · [Live Site](https://laya.sooraj.fun)

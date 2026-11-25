@@ -8,6 +8,7 @@ tags = ["Quantum", "PyTorch", "FastAPI", "React", "Optimization"]
 
 [extra]
 url = "https://github.com/whysooraj/Quanevac"
+banner = "banner.png"
 +++
 
 Quantum-enhanced evacuation routing system integrating PyTorch LSTM flood prediction, Qiskit QAOA / IBM Quantum hardware, and OSRM real road mapping.

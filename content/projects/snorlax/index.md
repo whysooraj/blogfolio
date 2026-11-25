@@ -8,6 +8,7 @@ tags = ["FastAPI", "Redis", "Celery", "Machine Learning"]
 
 [extra]
 url = "https://github.com/whysooraj/snorlax"
+banner = "banner.png"
 +++
 
 An automated detective that filters out downstream log noise in microservices to isolate "Patient Zero" crash errors.

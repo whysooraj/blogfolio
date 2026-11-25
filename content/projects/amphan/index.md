@@ -8,6 +8,7 @@ tags = ["Quantum", "FastAPI", "React", "Optimization"]
 
 [extra]
 url = "https://github.com/whysooraj/Amphan"
+banner = "banner.png"
 +++
 
 AI-powered decision support system leveraging Quantum Approximate Optimization Algorithms (QAOA) to solve complex cyclone evacuation routing.

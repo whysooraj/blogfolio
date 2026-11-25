@@ -8,6 +8,7 @@ tags = ["Three.js", "Next.js", "TypeScript", "WebGL"]
 
 [extra]
 url = "https://github.com/whysooraj/echo-in-orbits"
+banner = "banner.png"
 +++
 
 An immersive 3D spherical planetarium planet simulation where user confessions are placed using Fibonacci sphere distribution.
@@ -28,4 +29,4 @@ It started on a Saturday morning with a blank canvas and a lot of math errors. P
 I'd rewrite the rendering loops to batch draw calls using instanced meshes, so the frame rate doesn't drop when the universe gets crowded with thousands of confessions.
 
 ### Links
-[GitHub](https://github.com/whysooraj/echo-in-orbits)
+[GitHub](https://github.com/whysooraj/echo-in-orbits) · [Live Site](https://echo.sooraj.fun)

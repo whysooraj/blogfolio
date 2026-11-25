@@ -8,6 +8,7 @@ tags = ["Python", "Next.js", "Clerk", "NLP"]
 
 [extra]
 url = "https://github.com/whysooraj/carrer-gap-analyser"
+banner = "banner.png"
 +++
 
 An intelligent full-stack platform designed to analyze career skills gaps, leveraging NLP and asynchronous processing to deliver personalized learning roadmaps.

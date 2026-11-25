@@ -8,6 +8,7 @@ tags = ["Node", "Proxy", "Claude", "Gemini"]
 
 [extra]
 url = "https://github.com/whysooraj/CodeWeaver"
+banner = "banner.png"
 +++
 
 Lightweight, zero-dependency local proxy bridging Claude Code Anthropic API calls to Gemini CLI Google OAuth sessions.
