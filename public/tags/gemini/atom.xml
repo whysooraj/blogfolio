@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - Gemini</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/gemini/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/gemini/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-07-18T00:00:00+00:00</updated>
-    <id>https://blog.sooraj.fun/tags/gemini/atom.xml</id>
+    <id>https://blog.whysooraj.is-a.dev/tags/gemini/atom.xml</id>
     <entry xml:lang="en">
         <title>CodeWeaver</title>
         <published>2026-07-18T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/codeweaver/"/>
-        <id>https://blog.sooraj.fun/projects/codeweaver/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/codeweaver/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/codeweaver/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/codeweaver/">&lt;p&gt;Lightweight, zero-dependency local proxy bridging Claude Code Anthropic API calls to Gemini CLI Google OAuth sessions.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/codeweaver/">&lt;p&gt;Lightweight, zero-dependency local proxy bridging Claude Code Anthropic API calls to Gemini CLI Google OAuth sessions.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Claude Code is a fast CLI tool for terminal coding, but Anthropic API token costs add up quickly during extended refactoring sessions. Google OAuth sessions provide generous daily quotas for personal development. CodeWeaver translates protocol formats in flight so Claude Code connects directly to Gemini models.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
@@ -55,10 +55,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/blog/codeweaver-launch/"/>
-        <id>https://blog.sooraj.fun/blog/codeweaver-launch/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-problem&quot;&gt;The Problem&lt;&#x2F;h2&gt;
 &lt;p&gt;If you&#x27;re a developer working with AI coding agents, you&#x27;ve probably noticed a split in the ecosystem:&lt;&#x2F;p&gt;

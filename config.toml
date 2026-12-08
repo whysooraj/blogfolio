@@ -1,5 +1,5 @@
 title = "whysooraj's Portfolio"
-base_url = "https://blog.sooraj.fun/"
+base_url = "https://blog.whysooraj.is-a.dev/"
 description = "Portfolio showcasing projects and research."
 theme = "axetrine"
 compile_sass = true
@@ -15,7 +15,7 @@ taxonomies = [
 
 
 [extra]
-accent_color = "hsl(0, 0%, 50%)"
+accent_color = "hsl(142, 71%, 45%)"
 timezone = "Asia/Kolkata"
 date_format = "%d %B %Y"
 date_locale = "en_IN"

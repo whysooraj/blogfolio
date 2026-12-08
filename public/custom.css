@@ -19,7 +19,7 @@
   flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
-  min-height: calc(100vh - 3.75rem) !important;
+  min-height: calc(100dvh - 3.75rem) !important;
   padding-bottom: 4rem !important;
 }
 
@@ -42,13 +42,14 @@
   }
   .hero-container {
     flex-direction: column-reverse !important;
-    justify-content: center !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
     padding: 1rem 1rem !important;
     flex-wrap: wrap !important;
     gap: 1.25rem !important;
   }
   .hero-content {
-    text-align: center !important;
+    text-align: left !important;
     max-width: 100% !important;
   }
   .retro-avatar-container {
@@ -111,9 +112,9 @@ html, body {
 
 #main-content .portfolio-column article {
   box-shadow: none !important;
-  border: 2px solid var(--accent-color) !important;
-  background-color: var(--surface-solid) !important;
-  border-radius: var(--rounded-corner);
+  border: 1px solid var(--border-zinc, #27272a) !important;
+  background-color: var(--surface-solid, #09090b) !important;
+  border-radius: 8px !important;
   padding: 1rem;
   break-inside: avoid;
   min-width: 0;
@@ -179,8 +180,8 @@ article table {
   margin-right: -1rem;
   margin-top: -1rem;
   margin-bottom: 1rem;
-  border-top-left-radius: calc(var(--rounded-corner) - 2px);
-  border-top-right-radius: calc(var(--rounded-corner) - 2px);
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
   display: block;
   transition: transform var(--transition-bezier), filter var(--transition);
 }
@@ -435,5 +436,5 @@ article.fancy-list ul li:hover {
   opacity: 0.45;
   font-style: italic;
   border: 1px dashed var(--accent-color);
-  border-radius: var(--rounded-corner);
+  border-radius: 8px;
 }

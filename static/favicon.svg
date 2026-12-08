@@ -1,31 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <!-- Red Mask Base -->
-  <ellipse cx="64" cy="64" rx="56" ry="60" fill="#E50914" stroke="#000000" stroke-width="6"/>
-  
-  <!-- Web Pattern -->
-  <!-- Vertical and Horizontal Lines -->
-  <path d="M64 4 V124 M8 64 H120" stroke="#000000" stroke-width="3"/>
-  <!-- Diagonal Lines -->
-  <path d="M24 24 L104 104 M24 104 L104 24" stroke="#000000" stroke-width="3"/>
-  
-  <!-- Concentric Web Loops -->
-  <!-- Inner Loop -->
-  <path d="M64 34 Q79 49 94 64 Q79 79 64 94 Q49 79 34 64 Q49 49 64 34 Z" fill="none" stroke="#000000" stroke-width="2.5"/>
-  <!-- Outer Loop -->
-  <path d="M64 16 Q89 40 112 64 Q89 88 64 112 Q40 88 16 64 Q40 40 64 16 Z" fill="none" stroke="#000000" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Spider-Man Spider Emblem / Insignia -->
+  <g fill="#E50914" stroke="#000000" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Abdomen & Thorax -->
+    <path d="M 256 180 C 242 180 232 195 232 215 C 232 235 240 250 248 265 L 244 320 C 244 345 252 380 256 395 C 260 380 268 345 268 320 L 264 265 C 272 250 280 235 280 215 C 280 195 270 180 256 180 Z" stroke-width="12" />
+    
+    <!-- Head -->
+    <path d="M 256 130 C 242 130 238 145 240 165 C 248 172 264 172 272 165 C 274 145 270 130 256 130 Z" stroke-width="10" />
 
-  <!-- Spidey Eyes (White with thick black borders) -->
-  <!-- Left Eye -->
-  <path d="M 60 62 
-           C 54 48, 38 42, 22 48 
-           C 20 60, 24 74, 40 82 
-           C 52 88, 58 74, 60 62 Z" 
-        fill="#FFFFFF" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
-        
-  <!-- Right Eye -->
-  <path d="M 68 62 
-           C 74 48, 90 42, 106 48 
-           C 108 60, 104 74, 88 82 
-           C 76 88, 70 74, 68 62 Z" 
-        fill="#FFFFFF" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Upper Legs (Pair 1) -->
+    <!-- Left Top 1 -->
+    <path d="M 244 195 L 175 110 L 115 50 L 140 135 L 238 215" stroke-width="10" />
+    <!-- Right Top 1 -->
+    <path d="M 268 195 L 337 110 L 397 50 L 372 135 L 274 215" stroke-width="10" />
+
+    <!-- Upper Legs (Pair 2) -->
+    <!-- Left Top 2 -->
+    <path d="M 242 220 L 140 170 L 60 145 L 110 215 L 236 240" stroke-width="10" />
+    <!-- Right Top 2 -->
+    <path d="M 270 220 L 372 170 L 452 145 L 402 215 L 276 240" stroke-width="10" />
+
+    <!-- Lower Legs (Pair 3) -->
+    <!-- Left Bottom 1 -->
+    <path d="M 244 265 L 125 290 L 50 350 L 135 340 L 244 285" stroke-width="10" />
+    <!-- Right Bottom 1 -->
+    <path d="M 268 265 L 387 290 L 462 350 L 377 340 L 268 285" stroke-width="10" />
+
+    <!-- Lower Legs (Pair 4) -->
+    <!-- Left Bottom 2 -->
+    <path d="M 246 295 L 160 380 L 120 465 L 175 410 L 248 335" stroke-width="10" />
+    <!-- Right Bottom 2 -->
+    <path d="M 266 295 L 352 380 L 392 465 L 337 410 L 264 335" stroke-width="10" />
+  </g>
 </svg>

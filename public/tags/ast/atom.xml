@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>whysooraj&#x27;s Portfolio - AST</title>
+    <subtitle>Portfolio showcasing projects and research.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/ast/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-11-26T00:00:00+00:00</updated>
+    <id>https://blog.whysooraj.is-a.dev/tags/ast/atom.xml</id>
+    <entry xml:lang="en">
+        <title>prism</title>
+        <published>2026-11-26T00:00:00+00:00</published>
+        <updated>2026-11-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/prism/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/prism/</id>
+        
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/prism/">&lt;p&gt;Deterministic web layout inspection and structural repository intelligence engine for AI coding agents via Model Context Protocol (MCP) and open Agent Skills (&lt;code&gt;agentskills.io&lt;&#x2F;code&gt;).&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;AI coding agents are notoriously bad at frontend QA and deep codebase navigation because they operate on low-signal approximations. When reviewing web UI, LLMs either get raw uncomputed HTML (missing rendered box dimensions, computed fonts, and colors) or downscaled screenshots where padding shifts, alignment drift, and WCAG contrast violations cannot be mathematically verified. When navigating foreign repositories, they either dump whole files into context (saturating tokens) or use naive string regexes lacking AST symbol understanding.&lt;&#x2F;p&gt;
+&lt;p&gt;Prism bridges this gap by turning web pages and codebases into deterministic, queryable facts.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Chromium Layout &amp;amp; Box-Model Engine&lt;&#x2F;strong&gt;: Uses Playwright to extract exact CSS box models (&lt;code&gt;padding&lt;&#x2F;code&gt;, &lt;code&gt;margin&lt;&#x2F;code&gt;, &lt;code&gt;rect&lt;&#x2F;code&gt;), computed typography tokens, 4&#x2F;8pt spacing compliance, and WCAG 2.1 AA&#x2F;AAA contrast ratios with 0 token waste.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;AST Codebase &amp;amp; Route Analyzer&lt;&#x2F;strong&gt;: Shallow-clones repositories, parses AST symbols, maps HTTP endpoints&#x2F;routes, and computes blast radius before an agent edits code.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Bi-Directional Source Correlation (&lt;code&gt;find_ui_source&lt;&#x2F;code&gt;)&lt;&#x2F;strong&gt;: Maps any rendered DOM node back to its exact TSX&#x2F;JSX source component file and line number with confidence scoring.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Regression &amp;amp; Layout Shift Verification (&lt;code&gt;verify_change&lt;&#x2F;code&gt;)&lt;&#x2F;strong&gt;: Compares layout trees before and after agent modifications to verify bugfixes, calculate cumulative layout shift (CLS), and flag unintended visual regressions.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;70+ Agent Integrations&lt;&#x2F;strong&gt;: Auto-configures across Antigravity (&lt;code&gt;agy&lt;&#x2F;code&gt;), Claude Code, Cursor, Codex, OpenClaw, Hermes, Cline, Roo Code, and Windsurf via one-line installer.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;projects&#x2F;prism.png&quot; alt=&quot;Prism UI Inspector and AST Pipeline Preview&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;tools-suite-13-mcp-tools&quot;&gt;Tools Suite (13 MCP Tools)&lt;&#x2F;h3&gt;
+&lt;p&gt;Prism exposes a comprehensive JSON-RPC 2.0 tool suite over stdio and SSE:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;connect_project&lt;&#x2F;code&gt;: Registers local repo and running dev server to establish an active context session.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;inspect_page&lt;&#x2F;code&gt;: Inspects current running app with token-efficient summaries.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;inspect_website&lt;&#x2F;code&gt;: Extracts full layout tree, CSS tokens, WCAG contrast audits, and vector wireframe SVGs.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;capture_screenshots&lt;&#x2F;code&gt;: Dual-viewport capture (1440x900 desktop and 390x844 mobile).&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;find_ui_source&lt;&#x2F;code&gt;: Correlates DOM elements to likely JSX&#x2F;TSX source lines.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;verify_change&lt;&#x2F;code&gt;: Detects resolved defects and visual regressions between two states.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;index_repository&lt;&#x2F;code&gt;: Fast AST symbol and route extraction.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;search_codebase&lt;&#x2F;code&gt;: AST relevance search for functions, classes, and routes.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;get_file&lt;&#x2F;code&gt;: Surgical line-sliced retrieval with line numbers.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;trace_symbol&lt;&#x2F;code&gt;: Traces definitions, callers, callees, and route handlers.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;trace_impact&lt;&#x2F;code&gt;: Depth-3 blast radius analysis with risk scoring.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;get_context&lt;&#x2F;code&gt;: Unified token-efficient context packet for any selector&#x2F;element.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;explain_architecture&lt;&#x2F;code&gt;: High-level tech stack and entry-point summary.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;interactive-playground-chatgpt-custom-actions&quot;&gt;Interactive Playground &amp;amp; ChatGPT Custom Actions&lt;&#x2F;h3&gt;
+&lt;p&gt;Prism also includes a standalone browser UI inspector (&lt;code&gt;&#x2F;ui&lt;&#x2F;code&gt;) and native OpenAPI 3.1 endpoints (&lt;code&gt;&#x2F;openapi.json&lt;&#x2F;code&gt;), enabling ChatGPT Custom Actions integration on mobile and web.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;prism&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
+</feed>

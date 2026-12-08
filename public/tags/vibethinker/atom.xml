@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - vibethinker</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/vibethinker/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/vibethinker/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-07-05T00:00:00+00:00</updated>
-    <id>https://blog.sooraj.fun/tags/vibethinker/atom.xml</id>
+    <id>https://blog.whysooraj.is-a.dev/tags/vibethinker/atom.xml</id>
     <entry xml:lang="en">
         <title>The Paradox of VibeThinker:3B — SOTA Reasoning, Futile Agency</title>
         <published>2026-07-05T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/"/>
-        <id>https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/">&lt;p&gt;In June 2026, Weibo AI introduced &lt;strong&gt;VibeThinker:3B&lt;&#x2F;strong&gt;, a 3-billion-parameter model that disrupted the conventional correlation between model scale and reasoning capability. Built on the Qwen2.5-Coder-3B foundation, VibeThinker:3B matches or exceeds frontier models orders of magnitude larger on highly structured reasoning benchmarks.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/">&lt;p&gt;In June 2026, Weibo AI introduced &lt;strong&gt;VibeThinker:3B&lt;&#x2F;strong&gt;, a 3-billion-parameter model that disrupted the conventional correlation between model scale and reasoning capability. Built on the Qwen2.5-Coder-3B foundation, VibeThinker:3B matches or exceeds frontier models orders of magnitude larger on highly structured reasoning benchmarks.&lt;&#x2F;p&gt;
 &lt;p&gt;Yet, when integrated into autonomous agentic coding frameworks (such as SWE-bench environments or multi-tool developer loops), the model’s performance degrades rapidly. This analysis explores the technical architecture driving VibeThinker’s success and the underlying limitations that prevent its application in agentic workflows.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;benchmarks-redefining-efficiency-in-closed-world-logic&quot;&gt;Benchmarks: Redefining Efficiency in Closed-World Logic&lt;&#x2F;h2&gt;

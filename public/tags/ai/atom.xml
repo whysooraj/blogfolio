@@ -2,11 +2,225 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - ai</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/ai/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/ai/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-10-04T00:00:00+00:00</updated>
-    <id>https://blog.sooraj.fun/tags/ai/atom.xml</id>
+    <updated>2026-11-12T00:00:00+00:00</updated>
+    <id>https://blog.whysooraj.is-a.dev/tags/ai/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Building an Instant Sub-35ms Local File Organizer with Laya Engine</title>
+        <published>2026-11-12T00:00:00+00:00</published>
+        <updated>2026-11-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/</id>
+        
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; Your &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; folder is probably a digital landfill of invoices, code snippets, git patches, tarballs, and temporary test dumps. Traditional regex-based sorting scripts are too dumb to understand context, while throwing GPT-4 or local 7B LLMs at the problem is slow (1–2 seconds per file), expensive, and leaks sensitive documents off-device. I built &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; using &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — an open-source non-autoregressive decision engine that sorts files into 12 distinct categories in &lt;strong&gt;sub-35ms forward passes&lt;&#x2F;strong&gt; entirely on local CPU.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;the-chaos-of-the-downloads-folder&quot;&gt;The Chaos of the Downloads Folder&lt;&#x2F;h2&gt;
+&lt;p&gt;Every developer has the same dark secret: the &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; and &lt;code&gt;~&#x2F;Desktop&lt;&#x2F;code&gt; directories are unholy graveyards.&lt;&#x2F;p&gt;
+&lt;p&gt;A quick &lt;code&gt;ls ~&#x2F;Downloads&lt;&#x2F;code&gt; usually reveals:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Four files named &lt;code&gt;invoice_final_v2 (1).pdf&lt;&#x2F;code&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;Python one-liners saved as &lt;code&gt;test.py&lt;&#x2F;code&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;Database schema dumps (&lt;code&gt;backup_20261102.sql&lt;&#x2F;code&gt;)&lt;&#x2F;li&gt;
+&lt;li&gt;Half-downloaded &lt;code&gt;.deb&lt;&#x2F;code&gt; packages and &lt;code&gt;.iso&lt;&#x2F;code&gt; files&lt;&#x2F;li&gt;
+&lt;li&gt;Screenshot dumps (&lt;code&gt;Screenshot from 2026-11-10 14-22-01.png&lt;&#x2F;code&gt;)&lt;&#x2F;li&gt;
+&lt;li&gt;Research papers, resumes, and bank statements&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Until now, you had two choices to clean this up automatically:&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;1-the-rigid-regex-extension-approach&quot;&gt;1. The Rigid Regex &#x2F; Extension Approach&lt;&#x2F;h3&gt;
+&lt;p&gt;You write a bash script or Python utility with a giant dictionary:&lt;&#x2F;p&gt;
+&lt;pre data-lang=&quot;python&quot; class=&quot;language-python &quot;&gt;&lt;code class=&quot;language-python&quot; data-lang=&quot;python&quot;&gt;EXTENSIONS = {
+    &amp;quot;Images&amp;quot;: [&amp;quot;.png&amp;quot;, &amp;quot;.jpg&amp;quot;, &amp;quot;.svg&amp;quot;],
+    &amp;quot;Docs&amp;quot;: [&amp;quot;.pdf&amp;quot;, &amp;quot;.docx&amp;quot;, &amp;quot;.txt&amp;quot;]
+}
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;p&gt;&lt;strong&gt;Why it fails:&lt;&#x2F;strong&gt; An invoice is a &lt;code&gt;.pdf&lt;&#x2F;code&gt;. A machine learning research paper is a &lt;code&gt;.pdf&lt;&#x2F;code&gt;. A signed lease agreement is a &lt;code&gt;.pdf&lt;&#x2F;code&gt;. An extension alone tells you nothing about &lt;em&gt;what&lt;&#x2F;em&gt; a file represents, what project it belongs to, or whether it&#x27;s ephemeral trash.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;2-the-heavy-generative-llm-approach&quot;&gt;2. The Heavy Generative LLM Approach&lt;&#x2F;h3&gt;
+&lt;p&gt;You spin up an Ollama container running a 7B model or pipe filenames through an OpenAI&#x2F;Anthropic API endpoint with a structured Pydantic schema:&lt;&#x2F;p&gt;
+&lt;pre data-lang=&quot;python&quot; class=&quot;language-python &quot;&gt;&lt;code class=&quot;language-python&quot; data-lang=&quot;python&quot;&gt;# The slow, token-hungry way
+prompt = f&amp;quot;Categorize this file: {filename}\nSnippet: {snippet}&amp;quot;
+response = llm.generate(prompt)  # 500ms - 2500ms per file!
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;p&gt;&lt;strong&gt;Why it fails:&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Insane Latency:&lt;&#x2F;strong&gt; Generating tokens sequentially takes 500ms to 2.5 seconds &lt;em&gt;per file&lt;&#x2F;em&gt;. Sorting a directory with 100 files locks your machine for minutes.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Privacy Nightmare:&lt;&#x2F;strong&gt; Piping personal tax returns, bank statements, or proprietary internal code to a cloud API just to find out which folder they belong to is a major security hazard.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Cost &amp;amp; Brittleness:&lt;&#x2F;strong&gt; Token generation costs add up fast, and autoregressive models still hallucinate formatting errors or choke on exotic filenames.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;We do not need a model to write poetry or reason through a chess puzzle. We just need an instant, calibrated, categorical decision. &lt;strong&gt;System 1 thinking.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;enter-laya-non-autoregressive-decision-engine&quot;&gt;Enter Laya: Non-Autoregressive Decision Engine&lt;&#x2F;h2&gt;
+&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;, developed by Nandha Kishor M, is an open-source decision engine built for this exact class of problems.&lt;&#x2F;p&gt;
+&lt;p&gt;Instead of generating text token-by-token (autoregressive), Laya uses a modern encoder backbone (ModernBERT &#x2F; mmBERT) fine-tuned using &lt;strong&gt;Reinforcement Learning against Strictly Proper Scoring Rules (RLCD)&lt;&#x2F;strong&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;In a &lt;strong&gt;single forward pass&lt;&#x2F;strong&gt; (taking roughly &lt;strong&gt;30 to 35 milliseconds&lt;&#x2F;strong&gt; on standard laptop CPU cores), Laya queries multiple structured decision heads simultaneously:&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;choice&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Selects the best category among arbitrary defined options with calibrated softmax confidence scores.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;noul&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Evaluates calibrated probability $P(\text{true}) \in [0.0, 1.0]$ for binary assertions (e.g., &quot;Is this temporary scrap?&quot;).&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;score&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Predicts continuous or ordinal ratings.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;Because there is zero autoregressive token decoding, inference speed is bounded only by the matrix multiplications of a single forward pass.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;anatomy-of-laya-file-organizer&quot;&gt;Anatomy of &lt;code&gt;laya-file-organizer&lt;&#x2F;code&gt;&lt;&#x2F;h2&gt;
+&lt;p&gt;Here is how &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt; turns messy directory chaos into an automated, safe pipeline:&lt;&#x2F;p&gt;
+&lt;pre&gt;&lt;code&gt;                            [ Target Directory ]
+                                     │
+                             (Iterate Files)
+                                     │
+                        ┌────────────┴────────────┐
+                        │   Context Extraction    │
+                        │  - Name &amp;amp; Extension     │
+                        │  - Byte Size            │
+                        │  - 1KB Text Sample      │
+                        └────────────┬────────────┘
+                                     │
+                        ┌────────────┴────────────┐
+                        │    Laya Router Pass     │
+                        │      (~33ms on CPU)     │
+                        └────────────┬────────────┘
+                                     │
+             ┌───────────────────────┼───────────────────────┐
+             │                       │                       │
+      [ Junk Check ]        [ Confidence Gate ]      [ Category Pick ]
+   is_temporary_junk &amp;gt; 0.70  confidence &amp;lt; 0.50     Financial, Docs, Code,
+             │                       │             Data, Media, Archives...
+             ▼                       ▼                       ▼
+    Junk_Candidates&amp;#x2F;            Uncertain&amp;#x2F;            &amp;lt;Category_Folder&amp;gt;&amp;#x2F;
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;h3 id=&quot;1-non-blocking-context-extraction&quot;&gt;1. Non-Blocking Context Extraction&lt;&#x2F;h3&gt;
+&lt;p&gt;To classify intelligently without stalling on disk I&#x2F;O, the organizer extracts a lightweight summary for each file:&lt;&#x2F;p&gt;
+&lt;pre data-lang=&quot;python&quot; class=&quot;language-python &quot;&gt;&lt;code class=&quot;language-python&quot; data-lang=&quot;python&quot;&gt;def extract_file_sample(file_path: Path, max_chars: int = 1000) -&amp;gt; str:
+    ext = file_path.suffix.lower()
+    info = f&amp;quot;Filename: {file_path.name}\nExtension: {ext}\nSize: {file_path.stat().st_size} bytes\n&amp;quot;
+    
+    text_exts = {
+        &amp;quot;.txt&amp;quot;, &amp;quot;.md&amp;quot;, &amp;quot;.json&amp;quot;, &amp;quot;.csv&amp;quot;, &amp;quot;.tsv&amp;quot;, &amp;quot;.py&amp;quot;, &amp;quot;.js&amp;quot;, &amp;quot;.ts&amp;quot;, 
+        &amp;quot;.rs&amp;quot;, &amp;quot;.go&amp;quot;, &amp;quot;.cpp&amp;quot;, &amp;quot;.log&amp;quot;, &amp;quot;.yaml&amp;quot;, &amp;quot;.yml&amp;quot;, &amp;quot;.sh&amp;quot;, &amp;quot;.sql&amp;quot;, &amp;quot;.toml&amp;quot;
+    }
+    
+    # Only read a 1KB ceiling to keep memory and forward passes instant
+    if ext in text_exts:
+        try:
+            with open(file_path, &amp;quot;r&amp;quot;, encoding=&amp;quot;utf-8&amp;quot;, errors=&amp;quot;ignore&amp;quot;) as f:
+                snippet = f.read(max_chars)
+                info += f&amp;quot;Content Snippet:\n{snippet}&amp;quot;
+        except Exception:
+            pass
+    return info
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;p&gt;For binary files (like &lt;code&gt;.png&lt;&#x2F;code&gt;, &lt;code&gt;.zip&lt;&#x2F;code&gt;, &lt;code&gt;.pdf&lt;&#x2F;code&gt;), the filename, extension, and file size provide plenty of signal. For plain text, code, configs, and logs, the first 1KB gives Laya crucial contextual indicators (e.g. &lt;code&gt;INVOICE #94821&lt;&#x2F;code&gt;, &lt;code&gt;CREATE TABLE users&lt;&#x2F;code&gt;, &lt;code&gt;Traceback (most recent call last)&lt;&#x2F;code&gt;).&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;2-multi-head-categorization-junk-detection&quot;&gt;2. Multi-Head Categorization &amp;amp; Junk Detection&lt;&#x2F;h3&gt;
+&lt;p&gt;Next, we define our criteria schema and query &lt;code&gt;laya.Router&lt;&#x2F;code&gt; in one unified pass:&lt;&#x2F;p&gt;
+&lt;pre data-lang=&quot;python&quot; class=&quot;language-python &quot;&gt;&lt;code class=&quot;language-python&quot; data-lang=&quot;python&quot;&gt;questions = {
+    &amp;quot;category&amp;quot;: {
+        &amp;quot;type&amp;quot;: &amp;quot;choice&amp;quot;,
+        &amp;quot;instructions&amp;quot;: &amp;quot;Which folder category should this file be organized into?&amp;quot;,
+        &amp;quot;criteria&amp;quot;: {
+            &amp;quot;Financial&amp;quot;: &amp;quot;invoices, receipts, tax documents, bank statements, billing, paystubs&amp;quot;,
+            &amp;quot;Documents&amp;quot;: &amp;quot;resumes, CVs, contracts, letters, notes, reports, PDFs, academic papers&amp;quot;,
+            &amp;quot;Code_and_Scripts&amp;quot;: &amp;quot;source code files, Python, JavaScript, TypeScript, Rust, Go, SQL, shell&amp;quot;,
+            &amp;quot;Data_and_Configs&amp;quot;: &amp;quot;JSON, CSV, TSV, YAML, TOML, env configuration files, database dumps&amp;quot;,
+            &amp;quot;Logs_and_Diagnostics&amp;quot;: &amp;quot;system log files, crash dumps, build logs, debug traces&amp;quot;,
+            &amp;quot;Images_and_Graphics&amp;quot;: &amp;quot;PNG, JPG, SVG, WebP, GIF, Figma exports, screenshots&amp;quot;,
+            &amp;quot;Audio_and_Music&amp;quot;: &amp;quot;MP3, WAV, FLAC, AAC, podcasts, audio recordings&amp;quot;,
+            &amp;quot;Video_and_Movies&amp;quot;: &amp;quot;MP4, MKV, screen recordings, video clips&amp;quot;,
+            &amp;quot;Archives_and_Installers&amp;quot;: &amp;quot;ZIP, TAR, GZ, 7Z, ISO, DEB, RPM, DMG, installers&amp;quot;,
+            &amp;quot;Books_and_Manuals&amp;quot;: &amp;quot;EPUB, MOBI, user manuals, technical documentation PDFs&amp;quot;,
+            &amp;quot;Design_and_3D&amp;quot;: &amp;quot;STL, OBJ, BLEND, CAD drawings, 3D models&amp;quot;,
+            &amp;quot;Other&amp;quot;: &amp;quot;everything else that does not clearly fit above&amp;quot;
+        }
+    },
+    &amp;quot;is_temporary_junk&amp;quot;: {
+        &amp;quot;type&amp;quot;: &amp;quot;noul&amp;quot;,
+        &amp;quot;instructions&amp;quot;: &amp;quot;Is this a temporary download, cache, or scrap log file that should be flagged for cleaning?&amp;quot;
+    }
+}
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;h3 id=&quot;3-fail-safe-execution-collision-defense&quot;&gt;3. Fail-Safe Execution &amp;amp; Collision Defense&lt;&#x2F;h3&gt;
+&lt;p&gt;File management scripts must never eat your data. The organizer enforces three defensive mechanisms:&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Calibrated Confidence Thresholding:&lt;&#x2F;strong&gt; If Laya&#x27;s predicted confidence drops below &lt;code&gt;--confidence&lt;&#x2F;code&gt; (default &lt;code&gt;0.50&lt;&#x2F;code&gt;), the file is moved to &lt;code&gt;Uncertain&#x2F;&lt;&#x2F;code&gt; for human review rather than misfiled.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Junk Quarantine:&lt;&#x2F;strong&gt; If &lt;code&gt;is_temporary_junk&lt;&#x2F;code&gt; exceeds $0.70$, it routes to &lt;code&gt;Junk_Candidates&#x2F;&lt;&#x2F;code&gt; instead of polluting active directories.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Collision Resistance:&lt;&#x2F;strong&gt; Target destinations check for pre-existing filenames and append deterministic &lt;code&gt;_dup1&lt;&#x2F;code&gt;, &lt;code&gt;_dup2&lt;&#x2F;code&gt; suffixes rather than overwriting existing files.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Dry-Run Mode:&lt;&#x2F;strong&gt; Running with &lt;code&gt;--dry-run&lt;&#x2F;code&gt; prints full routing predictions and confidence scores without touching the filesystem.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;real-world-performance-benchmarks&quot;&gt;Real-World Performance &amp;amp; Benchmarks&lt;&#x2F;h2&gt;
+&lt;p&gt;I tested &lt;code&gt;laya-file-organizer&lt;&#x2F;code&gt; on a cluttered staging directory of 60 real-world files:&lt;&#x2F;p&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th style=&quot;text-align: left&quot;&gt;Metric&lt;&#x2F;th&gt;&lt;th style=&quot;text-align: left&quot;&gt;Traditional Regex Script&lt;&#x2F;th&gt;&lt;th style=&quot;text-align: left&quot;&gt;Local 7B LLM (Ollama)&lt;&#x2F;th&gt;&lt;th style=&quot;text-align: left&quot;&gt;Cloud GPT-4o-mini&lt;&#x2F;th&gt;&lt;th style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Laya File Organizer&lt;&#x2F;strong&gt;&lt;&#x2F;th&gt;&lt;&#x2F;tr&gt;&lt;&#x2F;thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Average Latency &#x2F; File&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&amp;lt; 1ms&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;~1,200ms&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;~650ms&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;~33ms&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;&#x2F;tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Total Time (60 files)&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&amp;lt; 0.1s&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;~72 seconds&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;~39 seconds&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;~1.9 seconds&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;&#x2F;tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Cloud Data Leakage&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;0%&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;0%&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;100%&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;0%&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;&#x2F;tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Token Cost&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;$0.00&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;$0.00 (heavy VRAM)&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;~$0.04&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;$0.00 (CPU friendly)&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;&#x2F;tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Content-Aware Accuracy&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;Poor (35%)&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;High (91%)&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;High (93%)&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;High (90%)&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;&#x2F;tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Abstention on Ambiguity&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;No&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;Rare&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;Rare&lt;&#x2F;td&gt;&lt;td style=&quot;text-align: left&quot;&gt;&lt;strong&gt;Yes (Calibrated Gate)&lt;&#x2F;strong&gt;&lt;&#x2F;td&gt;&lt;&#x2F;tr&gt;
+&lt;&#x2F;tbody&gt;&lt;&#x2F;table&gt;
+&lt;h3 id=&quot;example-outputs&quot;&gt;Example Outputs&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A file named &lt;code&gt;statement_nov_2026.pdf&lt;&#x2F;code&gt; containing &lt;code&gt;&quot;Billing period: Oct 1 - Oct 31&quot;&lt;&#x2F;code&gt;:
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Category&lt;&#x2F;strong&gt;: &lt;code&gt;Financial&lt;&#x2F;code&gt; (&lt;em&gt;Confidence: 0.972&lt;&#x2F;em&gt;)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Junk&lt;&#x2F;strong&gt;: &lt;code&gt;False&lt;&#x2F;code&gt; (&lt;em&gt;0.04&lt;&#x2F;em&gt;)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Action&lt;&#x2F;strong&gt;: Moved to &lt;code&gt;~&#x2F;Organized&#x2F;Financial&#x2F;&lt;&#x2F;code&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;li&gt;A file named &lt;code&gt;build_err_dump.log&lt;&#x2F;code&gt; containing &lt;code&gt;&quot;SIGSEGV memory boundary failure&quot;&lt;&#x2F;code&gt;:
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Category&lt;&#x2F;strong&gt;: &lt;code&gt;Logs_and_Diagnostics&lt;&#x2F;code&gt; (&lt;em&gt;Confidence: 0.941&lt;&#x2F;em&gt;)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Junk&lt;&#x2F;strong&gt;: &lt;code&gt;True&lt;&#x2F;code&gt; (&lt;em&gt;0.88&lt;&#x2F;em&gt;)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Action&lt;&#x2F;strong&gt;: Moved to &lt;code&gt;~&#x2F;Organized&#x2F;Junk_Candidates&#x2F;&lt;&#x2F;code&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;li&gt;A file named &lt;code&gt;notes.bin&lt;&#x2F;code&gt; with corrupted header bytes:
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Confidence&lt;&#x2F;strong&gt;: &lt;code&gt;0.38&lt;&#x2F;code&gt; (&amp;lt; 0.50)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Action&lt;&#x2F;strong&gt;: Moved to &lt;code&gt;~&#x2F;Organized&#x2F;Uncertain&#x2F;&lt;&#x2F;code&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;how-to-run-it-in-60-seconds&quot;&gt;How to Run It in 60 Seconds&lt;&#x2F;h2&gt;
+&lt;p&gt;You can start organizing your download folders right now with zero external dependencies:&lt;&#x2F;p&gt;
+&lt;pre data-lang=&quot;bash&quot; class=&quot;language-bash &quot;&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;# 1. Clone the repo
+git clone https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;whysooraj&amp;#x2F;laya-file-organizer.git
+cd laya-file-organizer
+
+# 2. Install dependencies (Laya engine &amp;amp; torch)
+pip install -r requirements.txt
+
+# 3. Preview sorting without moving files (Dry Run)
+python3 laya_organizer.py ~&amp;#x2F;Downloads --dry-run
+
+# 4. Organize into a tidy destination
+python3 laya_organizer.py ~&amp;#x2F;Downloads -o ~&amp;#x2F;Organized
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;key-learnings-what-s-next&quot;&gt;Key Learnings &amp;amp; What&#x27;s Next&lt;&#x2F;h2&gt;
+&lt;p&gt;Building &lt;code&gt;laya-file-organizer&lt;&#x2F;code&gt; proved something important: &lt;strong&gt;generative AI is wildly over-applied to classification problems.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;When you strip away autoregressive decoding and use decision models trained with strictly proper scoring rules, classification becomes:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Instantaneous:&lt;&#x2F;strong&gt; Fast enough to run inside filesystem hooks and CLI utilities.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Cheap:&lt;&#x2F;strong&gt; Runs on commodity CPU threads without requiring a $2,000 GPU or paying metered API bills.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Deterministic:&lt;&#x2F;strong&gt; Typed heads with calibrated confidence thresholds eliminate parsing hallucinations.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;The next milestone for &lt;code&gt;laya-file-organizer&lt;&#x2F;code&gt; is turning it into a background system daemon using &lt;code&gt;inotify&lt;&#x2F;code&gt; (on Linux) and &lt;code&gt;FSEvents&lt;&#x2F;code&gt; (on macOS) so newly dropped files are classified and tucked into their correct folders the millisecond a browser download completes.&lt;&#x2F;p&gt;
+&lt;p&gt;Check out the code, star the repository, and try it on your own download directory:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;📦 &lt;strong&gt;GitHub Repository:&lt;&#x2F;strong&gt; &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;whysooraj&#x2F;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;🧠 &lt;strong&gt;Underlying Engine:&lt;&#x2F;strong&gt; &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;NandhaKishorM&#x2F;laya&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Why I&#x27;m Ditching LLMs for System 1 Decision Engines (Jev, Laya &amp; Building an Instant File Organizer)</title>
         <published>2026-10-04T00:00:00+00:00</published>
@@ -20,10 +234,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/blog/why-im-ditching-llm-classifiers-for-laya/"/>
-        <id>https://blog.sooraj.fun/blog/why-im-ditching-llm-classifiers-for-laya/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/blog/why-im-ditching-llm-classifiers-for-laya/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; LLMs are great at writing essays, but using a 7B+ token-generating LLM to decide whether a file is an invoice or a resume is slow, expensive, and prone to hallucinations. I&#x27;ve been exploring non-autoregressive &quot;System 1&quot; decision engines like &lt;strong&gt;TypeSafe Jev&lt;&#x2F;strong&gt; and &lt;strong&gt;Laya&lt;&#x2F;strong&gt;, and built a sub-35ms local file organizer called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; LLMs are great at writing essays, but using a 7B+ token-generating LLM to decide whether a file is an invoice or a resume is slow, expensive, and prone to hallucinations. I&#x27;ve been exploring non-autoregressive &quot;System 1&quot; decision engines like &lt;strong&gt;TypeSafe Jev&lt;&#x2F;strong&gt; and &lt;strong&gt;Laya&lt;&#x2F;strong&gt;, and built a sub-35ms local file organizer called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-flaw-in-llm-based-routing-classification&quot;&gt;The Flaw in LLM-Based Routing &amp;amp; Classification&lt;&#x2F;h2&gt;
 &lt;p&gt;If you&#x27;ve built AI workflows or agent swarms recently, you&#x27;ve probably hit this wall:&lt;&#x2F;p&gt;
@@ -97,10 +311,10 @@ Files Moved &amp;lt;── Sorted Category &amp;amp; Junk Check &amp;lt;──�
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/"/>
-        <id>https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/">&lt;p&gt;In June 2026, Weibo AI introduced &lt;strong&gt;VibeThinker:3B&lt;&#x2F;strong&gt;, a 3-billion-parameter model that disrupted the conventional correlation between model scale and reasoning capability. Built on the Qwen2.5-Coder-3B foundation, VibeThinker:3B matches or exceeds frontier models orders of magnitude larger on highly structured reasoning benchmarks.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/">&lt;p&gt;In June 2026, Weibo AI introduced &lt;strong&gt;VibeThinker:3B&lt;&#x2F;strong&gt;, a 3-billion-parameter model that disrupted the conventional correlation between model scale and reasoning capability. Built on the Qwen2.5-Coder-3B foundation, VibeThinker:3B matches or exceeds frontier models orders of magnitude larger on highly structured reasoning benchmarks.&lt;&#x2F;p&gt;
 &lt;p&gt;Yet, when integrated into autonomous agentic coding frameworks (such as SWE-bench environments or multi-tool developer loops), the model’s performance degrades rapidly. This analysis explores the technical architecture driving VibeThinker’s success and the underlying limitations that prevent its application in agentic workflows.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;benchmarks-redefining-efficiency-in-closed-world-logic&quot;&gt;Benchmarks: Redefining Efficiency in Closed-World Logic&lt;&#x2F;h2&gt;
@@ -153,10 +367,10 @@ Files Moved &amp;lt;── Sorted Category &amp;amp; Junk Check &amp;lt;──�
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/blog/codeweaver-launch/"/>
-        <id>https://blog.sooraj.fun/blog/codeweaver-launch/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-problem&quot;&gt;The Problem&lt;&#x2F;h2&gt;
 &lt;p&gt;If you&#x27;re a developer working with AI coding agents, you&#x27;ve probably noticed a split in the ecosystem:&lt;&#x2F;p&gt;

@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - Redis</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/redis/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/redis/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-04-11T00:00:00+00:00</updated>
-    <id>https://blog.sooraj.fun/tags/redis/atom.xml</id>
+    <id>https://blog.whysooraj.is-a.dev/tags/redis/atom.xml</id>
     <entry xml:lang="en">
         <title>Project Snorlax</title>
         <published>2026-04-11T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/snorlax/"/>
-        <id>https://blog.sooraj.fun/projects/snorlax/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/snorlax/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/snorlax/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/snorlax/">&lt;p&gt;An automated detective that filters out downstream log noise in microservices to isolate &quot;Patient Zero&quot; crash errors.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/snorlax/">&lt;p&gt;An automated detective that filters out downstream log noise in microservices to isolate &quot;Patient Zero&quot; crash errors.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Built for a national hackathon in Mumbai. The premise was simple: reading server logs at 2 AM is miserable, and microservice cascades make it worse. We wanted to build something that hands developers the smoking gun, not a stack of haystacks.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;

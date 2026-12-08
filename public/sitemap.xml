@@ -1,292 +1,332 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://blog.sooraj.fun/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/blog/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/blog/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/blog/codeweaver-launch/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/</loc>
+        <lastmod>2026-11-12</lastmod>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/</loc>
         <lastmod>2024-07-04</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/blog/vibethinker-3b-reasoning-vs-agency/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/</loc>
         <lastmod>2026-07-05</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/blog/why-im-ditching-llm-classifiers-for-laya/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/</loc>
         <lastmod>2026-10-04</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/nanolog/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/</loc>
+        <lastmod>2026-11-12</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/nanolog/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/agent-setup/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/projects/agent-setup/</loc>
         <lastmod>2026-10-30</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/amphan/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/amphan/</loc>
         <lastmod>2026-03-25</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/besynx/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/besynx/</loc>
         <lastmod>2026-07-17</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/carrer-gap-analyser/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/carrer-gap-analyser/</loc>
         <lastmod>2026-03-30</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/codeweaver/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/codeweaver/</loc>
         <lastmod>2026-07-18</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/echoes-in-orbit/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/dev-context/</loc>
+        <lastmod>2026-11-25</lastmod>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/projects/echoes-in-orbit/</loc>
         <lastmod>2026-02-01</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/laya-file-organizer/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/laya-file-organizer/</loc>
         <lastmod>2026-10-05</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/moderix/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/moderix/</loc>
         <lastmod>2026-04-04</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/quanevac/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/prism/</loc>
+        <lastmod>2026-11-26</lastmod>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/projects/quanevac/</loc>
         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/projects/snorlax/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/projects/snorlax/</loc>
         <lastmod>2026-04-11</lastmod>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/agentic-coding/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/agentic-coding/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/agentic-coding/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/agentic-coding/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/ai-agents/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/ai-agents/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/ai-agents/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/ai-agents/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/ai/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/ai/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/ai/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/ai/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/bash/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/ast/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/bash/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/ast/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/benchmarks/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/bash/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/benchmarks/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/bash/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/celery/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/benchmarks/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/celery/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/benchmarks/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/claude/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/celery/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/claude/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/celery/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/clerk/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/claude/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/clerk/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/claude/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/cli/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/clerk/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/cli/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/clerk/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/docker/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/cli/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/docker/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/cli/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/fastapi/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/devops/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/fastapi/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/devops/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/gemini/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/docker/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/gemini/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/docker/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/hugging-face/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/fastapi/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/hugging-face/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/fastapi/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/jev/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/gemini/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/jev/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/gemini/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/laya/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/hugging-face/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/laya/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/hugging-face/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/llm/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/jev/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/llm/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/jev/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/machine-learning/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/laya/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/machine-learning/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/laya/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/next-js/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/llm/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/next-js/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/llm/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/nlp/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/machine-learning/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/nlp/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/machine-learning/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/node/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/mcp/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/node/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/mcp/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/open-source/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/next-js/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/open-source/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/next-js/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/optimization/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/nlp/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/optimization/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/nlp/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/p2p/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/node/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/p2p/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/node/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/proxy/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/open-source/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/proxy/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/open-source/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/python/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/optimization/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/python/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/optimization/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/pytorch/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/p2p/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/pytorch/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/p2p/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/quantum/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/playwright/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/quantum/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/playwright/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/react/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/proxy/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/react/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/proxy/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/redis/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/python/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/redis/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/python/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/rust/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/pytorch/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/rust/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/pytorch/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/security/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/quantum/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/security/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/quantum/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/sqlite/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/react/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/sqlite/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/react/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/three-js/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/redis/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/three-js/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/redis/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/trust-safety/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/rust/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/trust-safety/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/rust/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/typescript/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/security/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/typescript/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/security/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/vibethinker/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/sqlite/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/vibethinker/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/sqlite/page/1/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/webgl/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/three-js/</loc>
     </url>
     <url>
-        <loc>https://blog.sooraj.fun/tags/webgl/page/1/</loc>
+        <loc>https://blog.whysooraj.is-a.dev/tags/three-js/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/trust-safety/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/trust-safety/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/typescript/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/typescript/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/vibethinker/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/vibethinker/page/1/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/webgl/</loc>
+    </url>
+    <url>
+        <loc>https://blog.whysooraj.is-a.dev/tags/webgl/page/1/</loc>
     </url>
 </urlset>

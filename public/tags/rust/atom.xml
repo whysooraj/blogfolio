@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - Rust</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/rust/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/rust/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-07-17T00:00:00+00:00</updated>
-    <id>https://blog.sooraj.fun/tags/rust/atom.xml</id>
+    <id>https://blog.whysooraj.is-a.dev/tags/rust/atom.xml</id>
     <entry xml:lang="en">
         <title>besynx</title>
         <published>2026-07-17T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/besynx/"/>
-        <id>https://blog.sooraj.fun/projects/besynx/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/besynx/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/besynx/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/besynx/">&lt;p&gt;Secure, local-first, peer-to-peer browser history and cookie synchronization service powered by Rust, SQLite, and WebExtensions.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/besynx/">&lt;p&gt;Secure, local-first, peer-to-peer browser history and cookie synchronization service powered by Rust, SQLite, and WebExtensions.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Modern browsers isolate history and session credentials into separate silos, while cloud sync tools transmit unencrypted or centralized browsing data to third-party servers. besynx provides private, zero-cloud synchronization directly between local browsers and trusted devices.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;

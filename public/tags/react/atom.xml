@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - React</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.sooraj.fun/tags/react/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/"/>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/react/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-09-04T00:00:00+00:00</updated>
-    <id>https://blog.sooraj.fun/tags/react/atom.xml</id>
+    <id>https://blog.whysooraj.is-a.dev/tags/react/atom.xml</id>
     <entry xml:lang="en">
         <title>Quanevac</title>
         <published>2026-09-04T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/quanevac/"/>
-        <id>https://blog.sooraj.fun/projects/quanevac/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/quanevac/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/quanevac/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/quanevac/">&lt;p&gt;Quantum-enhanced evacuation routing system integrating PyTorch LSTM flood prediction, Qiskit QAOA &#x2F; IBM Quantum hardware, and OSRM real road mapping.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/quanevac/">&lt;p&gt;Quantum-enhanced evacuation routing system integrating PyTorch LSTM flood prediction, Qiskit QAOA &#x2F; IBM Quantum hardware, and OSRM real road mapping.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Severe coastal cyclones disrupt critical transit networks within hours. Classical heuristic routers struggle to assign congestion-free escape routes when storm surges submerge arterial highways. Quanevac couples temporal deep learning flood forecasts with quantum combinatorial optimization.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
@@ -55,10 +55,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.sooraj.fun/projects/amphan/"/>
-        <id>https://blog.sooraj.fun/projects/amphan/</id>
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/amphan/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/amphan/</id>
         
-        <content type="html" xml:base="https://blog.sooraj.fun/projects/amphan/">&lt;p&gt;AI-powered decision support system leveraging Quantum Approximate Optimization Algorithms (QAOA) to solve complex cyclone evacuation routing.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/amphan/">&lt;p&gt;AI-powered decision support system leveraging Quantum Approximate Optimization Algorithms (QAOA) to solve complex cyclone evacuation routing.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Born in a high-stress, 40-hour quantum hackathon hosted by SRM University AP. Cyclone evacuations are high-stakes graph problems where classical routers clog up; we turned to quantum math to see if we could map safety routes through the noise.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;

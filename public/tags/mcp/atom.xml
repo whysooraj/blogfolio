@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>whysooraj&#x27;s Portfolio - MCP</title>
+    <subtitle>Portfolio showcasing projects and research.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/mcp/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-11-26T00:00:00+00:00</updated>
+    <id>https://blog.whysooraj.is-a.dev/tags/mcp/atom.xml</id>
+    <entry xml:lang="en">
+        <title>prism</title>
+        <published>2026-11-26T00:00:00+00:00</published>
+        <updated>2026-11-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/prism/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/prism/</id>
+        
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/prism/">&lt;p&gt;Deterministic web layout inspection and structural repository intelligence engine for AI coding agents via Model Context Protocol (MCP) and open Agent Skills (&lt;code&gt;agentskills.io&lt;&#x2F;code&gt;).&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;AI coding agents are notoriously bad at frontend QA and deep codebase navigation because they operate on low-signal approximations. When reviewing web UI, LLMs either get raw uncomputed HTML (missing rendered box dimensions, computed fonts, and colors) or downscaled screenshots where padding shifts, alignment drift, and WCAG contrast violations cannot be mathematically verified. When navigating foreign repositories, they either dump whole files into context (saturating tokens) or use naive string regexes lacking AST symbol understanding.&lt;&#x2F;p&gt;
+&lt;p&gt;Prism bridges this gap by turning web pages and codebases into deterministic, queryable facts.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Chromium Layout &amp;amp; Box-Model Engine&lt;&#x2F;strong&gt;: Uses Playwright to extract exact CSS box models (&lt;code&gt;padding&lt;&#x2F;code&gt;, &lt;code&gt;margin&lt;&#x2F;code&gt;, &lt;code&gt;rect&lt;&#x2F;code&gt;), computed typography tokens, 4&#x2F;8pt spacing compliance, and WCAG 2.1 AA&#x2F;AAA contrast ratios with 0 token waste.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;AST Codebase &amp;amp; Route Analyzer&lt;&#x2F;strong&gt;: Shallow-clones repositories, parses AST symbols, maps HTTP endpoints&#x2F;routes, and computes blast radius before an agent edits code.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Bi-Directional Source Correlation (&lt;code&gt;find_ui_source&lt;&#x2F;code&gt;)&lt;&#x2F;strong&gt;: Maps any rendered DOM node back to its exact TSX&#x2F;JSX source component file and line number with confidence scoring.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Regression &amp;amp; Layout Shift Verification (&lt;code&gt;verify_change&lt;&#x2F;code&gt;)&lt;&#x2F;strong&gt;: Compares layout trees before and after agent modifications to verify bugfixes, calculate cumulative layout shift (CLS), and flag unintended visual regressions.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;70+ Agent Integrations&lt;&#x2F;strong&gt;: Auto-configures across Antigravity (&lt;code&gt;agy&lt;&#x2F;code&gt;), Claude Code, Cursor, Codex, OpenClaw, Hermes, Cline, Roo Code, and Windsurf via one-line installer.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;projects&#x2F;prism.png&quot; alt=&quot;Prism UI Inspector and AST Pipeline Preview&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;tools-suite-13-mcp-tools&quot;&gt;Tools Suite (13 MCP Tools)&lt;&#x2F;h3&gt;
+&lt;p&gt;Prism exposes a comprehensive JSON-RPC 2.0 tool suite over stdio and SSE:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;connect_project&lt;&#x2F;code&gt;: Registers local repo and running dev server to establish an active context session.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;inspect_page&lt;&#x2F;code&gt;: Inspects current running app with token-efficient summaries.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;inspect_website&lt;&#x2F;code&gt;: Extracts full layout tree, CSS tokens, WCAG contrast audits, and vector wireframe SVGs.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;capture_screenshots&lt;&#x2F;code&gt;: Dual-viewport capture (1440x900 desktop and 390x844 mobile).&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;find_ui_source&lt;&#x2F;code&gt;: Correlates DOM elements to likely JSX&#x2F;TSX source lines.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;verify_change&lt;&#x2F;code&gt;: Detects resolved defects and visual regressions between two states.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;index_repository&lt;&#x2F;code&gt;: Fast AST symbol and route extraction.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;search_codebase&lt;&#x2F;code&gt;: AST relevance search for functions, classes, and routes.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;get_file&lt;&#x2F;code&gt;: Surgical line-sliced retrieval with line numbers.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;trace_symbol&lt;&#x2F;code&gt;: Traces definitions, callers, callees, and route handlers.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;trace_impact&lt;&#x2F;code&gt;: Depth-3 blast radius analysis with risk scoring.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;get_context&lt;&#x2F;code&gt;: Unified token-efficient context packet for any selector&#x2F;element.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;code&gt;explain_architecture&lt;&#x2F;code&gt;: High-level tech stack and entry-point summary.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;interactive-playground-chatgpt-custom-actions&quot;&gt;Interactive Playground &amp;amp; ChatGPT Custom Actions&lt;&#x2F;h3&gt;
+&lt;p&gt;Prism also includes a standalone browser UI inspector (&lt;code&gt;&#x2F;ui&lt;&#x2F;code&gt;) and native OpenAPI 3.1 endpoints (&lt;code&gt;&#x2F;openapi.json&lt;&#x2F;code&gt;), enabling ChatGPT Custom Actions integration on mobile and web.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;prism&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>dev-context</title>
+        <published>2026-11-25T00:00:00+00:00</published>
+        <updated>2026-11-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/dev-context/"/>
+        <id>https://blog.whysooraj.is-a.dev/projects/dev-context/</id>
+        
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/dev-context/">&lt;p&gt;Local-first development context engine, cross-agent session handoff CLI (&lt;code&gt;dc&lt;&#x2F;code&gt;), and zero-dependency stdio MCP server for Antigravity, Claude Code, Cursor, and Codex.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
+&lt;p&gt;Whenever you switch repositories or hit an LLM context limit mid-refactor, the next coding agent wakes up blind. Minutes disappear re-running &lt;code&gt;git status&lt;&#x2F;code&gt;, scanning recent diffs, rediscovering blockers across sibling repositories, and re-explaining the exact next step. I wanted a sub-second, zero-dependency local layer that persists session state on disk and hands off concrete operational context across any coding agent.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Pre-Flight Workspace Dashboard (&lt;code&gt;dc&lt;&#x2F;code&gt;)&lt;&#x2F;strong&gt;: Runs a parallel Python standard-library scan across &lt;code&gt;$DEV_CONTEXT_DIR&lt;&#x2F;code&gt; (recursive depth 3 with &lt;code&gt;.git&lt;&#x2F;code&gt; worktree support), surfacing dirty repos, recent commits, active goals, and &lt;code&gt;ROADMAP.md&lt;&#x2F;code&gt; tasks with stable 4-character hex IDs.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Cross-Agent Session Handoff (&lt;code&gt;dc resume&lt;&#x2F;code&gt;)&lt;&#x2F;strong&gt;: Persists objective, lifecycle status, last completed step, blockers, and next concrete action so a fresh agent picks up without redundant discovery prompts (verified end-to-end by &lt;code&gt;tests&#x2F;test_blind_agent_handoff.py&lt;&#x2F;code&gt;).&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;projects&#x2F;dev-context-handoff.png&quot; alt=&quot;Cross-agent handoff sequence from Claude Code through atomic sessions.json to Cursor&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Built-in Stdio MCP Server (&lt;code&gt;dev_context_mcp.py&lt;&#x2F;code&gt;)&lt;&#x2F;strong&gt;: Zero-dependency JSON-RPC 2.0 stdio server exposing 8 primary tools (&lt;code&gt;get_project_context&lt;&#x2F;code&gt;, &lt;code&gt;get_current_goal&lt;&#x2F;code&gt;, &lt;code&gt;update_session&lt;&#x2F;code&gt;, &lt;code&gt;get_open_tasks&lt;&#x2F;code&gt;, &lt;code&gt;get_recent_changes&lt;&#x2F;code&gt;, &lt;code&gt;mark_task_status&lt;&#x2F;code&gt;, &lt;code&gt;get_next_action&lt;&#x2F;code&gt;, &lt;code&gt;get_resume_handoff&lt;&#x2F;code&gt;) plus 4 backward-compatible legacy aliases.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;projects&#x2F;dev-context-mcp.png&quot; alt=&quot;dev-context MCP explorer showing all 12 stdio JSON-RPC 2.0 tools&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Process-Safe Persistence&lt;&#x2F;strong&gt;: Protects &lt;code&gt;sessions.json&lt;&#x2F;code&gt; and &lt;code&gt;ROADMAP.md&lt;&#x2F;code&gt; with POSIX &lt;code&gt;fcntl.flock&lt;&#x2F;code&gt; on Linux&#x2F;macOS and &lt;code&gt;msvcrt.locking&lt;&#x2F;code&gt; on Windows, atomic &lt;code&gt;.tmp&lt;&#x2F;code&gt; + &lt;code&gt;fsync&lt;&#x2F;code&gt; + &lt;code&gt;os.replace&lt;&#x2F;code&gt; writes, and self-healing recovery backups for corrupted state files.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Non-Destructive Shell Hooks&lt;&#x2F;strong&gt;: One-line installer wraps &lt;code&gt;agy&lt;&#x2F;code&gt;, &lt;code&gt;claude&lt;&#x2F;code&gt;, and &lt;code&gt;codex&lt;&#x2F;code&gt; in Fish, Bash, or Zsh without modifying underlying binaries.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;what-happened&quot;&gt;What happened&lt;&#x2F;h3&gt;
+&lt;p&gt;Benchmarked via &lt;code&gt;benchmarks&#x2F;benchmark.py&lt;&#x2F;code&gt; against synthetic Git trees with 15% worktrees and 10% heavy dirty sets (50+ modified&#x2F;untracked files):&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;10 repos&lt;&#x2F;strong&gt;: 8.96 ms P50 (cold) &#x2F; 8.60 ms P50 (warm)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;100 repos&lt;&#x2F;strong&gt;: 70.93 ms P50 (cold) &#x2F; 76.48 ms P50 (warm)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;500 repos&lt;&#x2F;strong&gt;: 377.47 ms P50 (cold) &#x2F; 379.18 ms P50 (warm)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;1,000 repos&lt;&#x2F;strong&gt;: 743.99 ms P50 (cold) &#x2F; 765.06 ms P50 (warm)&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Subprocess timeout resilience&lt;&#x2F;strong&gt;: 45&#x2F;45 responsive repos discovered in 0.04s when 10% of repos hang.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;projects&#x2F;dev-context-benchmarks.png&quot; alt=&quot;Cold discovery latency scaling linearly up to 1,000 repositories&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;what-i-d-change&quot;&gt;What I&#x27;d change&lt;&#x2F;h3&gt;
+&lt;p&gt;I&#x27;d add optional file-watcher caching for multi-thousand-repo monorepo workspaces so repeated cold checks skip clean subtrees whose &lt;code&gt;.git&#x2F;index&lt;&#x2F;code&gt; mtimes have not moved.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;links&quot;&gt;Links&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;dev-context&quot;&gt;GitHub&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a href=&quot;https:&#x2F;&#x2F;m8ven.ai&#x2F;mcp&#x2F;whysooraj&#x2F;dev-context&quot;&gt;M8ven MCP Listing&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Zero-Drift AI: Bootstrapping a Universal Agent Environment in 5 Seconds</title>
+        <published>2026-11-12T00:00:00+00:00</published>
+        <updated>2026-11-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/</id>
+        
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; AI coding assistants like Claude Code, Gemini CLI, and Antigravity are only as effective as the tools, behavioral guardrails, and persistent context you give them. But moving between personal laptops, dual-boot Linux desktops, WSL2 on Windows, and ephemeral cloud VMs usually means facing &quot;agent amnesia&quot; and endless configuration drift. I created &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;agent-setup&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — a universal, cross-platform bootstrap package that deploys custom agent skills, Model Context Protocol (MCP) servers, runtime plugins, and system rules in under 5 seconds with a single curl or PowerShell one-liner.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;the-silent-problem-ai-agent-drift&quot;&gt;The Silent Problem: AI Agent Drift&lt;&#x2F;h2&gt;
+&lt;p&gt;If you use agentic AI tools daily to write production software, you&#x27;ve likely noticed a frustrating phenomenon:&lt;&#x2F;p&gt;
+&lt;p&gt;On your primary workstation, your agent is an unstoppable senior engineer. It:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Follows strict Test-Driven Development (TDD) red-green-refactor cycles.&lt;&#x2F;li&gt;
+&lt;li&gt;Runs memory persistence daemons across sessions.&lt;&#x2F;li&gt;
+&lt;li&gt;Leverages custom Model Context Protocol (MCP) servers for database inspections.&lt;&#x2F;li&gt;
+&lt;li&gt;Enforces defensive shell rules (no accidental &lt;code&gt;rm -rf&lt;&#x2F;code&gt;, no untested deployments).&lt;&#x2F;li&gt;
+&lt;li&gt;Uses token-killing CLI proxies like RTK to cut operational latency and token bills by 80%.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Then, you SSH into a remote cloud instance, spin up a new dev container, or open a terminal on your travel laptop.&lt;&#x2F;p&gt;
+&lt;p&gt;Suddenly, your agent has severe brain fog. It forgets your project conventions, hallucinates tools it doesn&#x27;t possess, invents unverified bash commands, and writes boilerplate code without tests.&lt;&#x2F;p&gt;
+&lt;p&gt;You are trapped in &lt;strong&gt;Agent Configuration Hell&lt;&#x2F;strong&gt;:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Manually cloning three different repositories.&lt;&#x2F;li&gt;
+&lt;li&gt;Copying hidden directories into &lt;code&gt;~&#x2F;.agents&#x2F;skills&#x2F;&lt;&#x2F;code&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;Hand-editing &lt;code&gt;~&#x2F;.gemini&#x2F;antigravity-cli&#x2F;mcp&#x2F;&lt;&#x2F;code&gt; JSON schemas.&lt;&#x2F;li&gt;
+&lt;li&gt;Copying over &lt;code&gt;AGENTS.md&lt;&#x2F;code&gt; and &lt;code&gt;GEMINI.md&lt;&#x2F;code&gt; system prompts.&lt;&#x2F;li&gt;
+&lt;li&gt;Fixing broken file permissions and path separators across Windows and POSIX systems.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;I got tired of repeating this 15-minute ceremony every time I opened a new machine. I wanted &lt;strong&gt;dotfiles for AI agents&lt;&#x2F;strong&gt; — reproducible, version-controlled, and deployable in a single command.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;the-4-layer-architecture-of-a-mature-agent&quot;&gt;The 4-Layer Architecture of a Mature Agent&lt;&#x2F;h2&gt;
+&lt;p&gt;Before writing the installer, I formalized what an AI coding assistant actually needs to operate at peak capability. It breaks down into four distinct layers:&lt;&#x2F;p&gt;
+&lt;pre&gt;&lt;code&gt;┌─────────────────────────────────────────────────────────────┐
+│ 4. System Rules &amp;amp; Directives (AGENTS.md, GEMINI.md)         │
+│    - Defensive bash patterns, verification-before-completion│
+├─────────────────────────────────────────────────────────────┤
+│ 3. Runtime Plugins &amp;amp; Hooks (~&amp;#x2F;.gemini&amp;#x2F;config&amp;#x2F;plugins&amp;#x2F;)      │
+│    - Ponytail (anti-over-engineering), RTK token proxy     │
+├─────────────────────────────────────────────────────────────┤
+│ 2. MCP Tool Definitions (~&amp;#x2F;.gemini&amp;#x2F;...&amp;#x2F;mcp&amp;#x2F;, mcp.json)      │
+│    - Memory stores (Engram), Beads task trackers, DB tools  │
+├─────────────────────────────────────────────────────────────┤
+│ 1. Agent Skills Catalog (~&amp;#x2F;.agents&amp;#x2F;skills&amp;#x2F;)                 │
+│    - Superpowers, TDD workflows, systematic debugging       │
+└─────────────────────────────────────────────────────────────┘
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;h3 id=&quot;layer-1-agent-skills-agents-skills&quot;&gt;Layer 1: Agent Skills (&lt;code&gt;~&#x2F;.agents&#x2F;skills&#x2F;&lt;&#x2F;code&gt;)&lt;&#x2F;h3&gt;
+&lt;p&gt;Skills are modular, executable playbooks that teach the model specialized execution patterns:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;superpowers&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: High-discipline engineering workflows (systematic debugging, TDD cycles, subagent dispatching, plan execution).&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;database-designer&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Automated schema generation, index optimization, and SQL migration validation.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;git-worktree-manager&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Frictionless parallel feature isolation without branch switching.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;mcp-builder&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Capabilities to scaffold and test new MCP tool servers on the fly.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;layer-2-model-context-protocol-servers-mcp&quot;&gt;Layer 2: Model Context Protocol Servers (MCP)&lt;&#x2F;h3&gt;
+&lt;p&gt;MCP allows the agent to interact with external tools and persistent states. Our setup configures:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Engram&lt;&#x2F;strong&gt;: Persistent cross-session and post-compaction vector memory.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Beads&lt;&#x2F;strong&gt;: Local issue and task tracking for multi-step agent execution.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Database Analyzers&lt;&#x2F;strong&gt;: Direct database schema querying without manual terminal copy-pasting.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;layer-3-runtime-plugins-token-killers&quot;&gt;Layer 3: Runtime Plugins &amp;amp; Token Killers&lt;&#x2F;h3&gt;
+&lt;p&gt;Extensions that hook into the agent&#x27;s lifecycle:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ponytail&lt;&#x2F;strong&gt;: A real-time anti-bloat auditor that prevents the agent from introducing over-engineered abstractions or unnecessary dependencies.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;RTK (Rust Token Killer)&lt;&#x2F;strong&gt;: A proxy layer that transparently intercepts verbose CLI output (&lt;code&gt;git status&lt;&#x2F;code&gt;, test runs, build logs) and compresses token payload by 60–90% before the LLM consumes it.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;layer-4-system-rules-behavioral-directives-agents-md-gemini-md&quot;&gt;Layer 4: System Rules &amp;amp; Behavioral Directives (&lt;code&gt;~&#x2F;AGENTS.md&lt;&#x2F;code&gt;, &lt;code&gt;~&#x2F;GEMINI.md&lt;&#x2F;code&gt;)&lt;&#x2F;h3&gt;
+&lt;p&gt;The supreme governing rules of engagement:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Mandatory verification: The agent cannot claim a task is &quot;fixed&quot; or &quot;complete&quot; without executing tests and showing terminal output evidence.&lt;&#x2F;li&gt;
+&lt;li&gt;Zero-cost budget constraints: Never spin up paid APIs or unmetered cloud instances.&lt;&#x2F;li&gt;
+&lt;li&gt;Documentation integrity: Never wipe existing codebase comments or licenses.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;the-universal-installer-how-it-works&quot;&gt;The Universal Installer: How It Works&lt;&#x2F;h2&gt;
+&lt;p&gt;The core philosophy of &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;agent-setup&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; is zero prerequisites. Whether you are on Arch Linux, macOS Sonoma, or Windows 11 PowerShell, you run a single one-liner and the entire 4-layer environment is built atomically.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;for-linux-macos-and-git-bash&quot;&gt;For Linux, macOS, and Git Bash:&lt;&#x2F;h3&gt;
+&lt;pre data-lang=&quot;bash&quot; class=&quot;language-bash &quot;&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;curl -fsSL https:&amp;#x2F;&amp;#x2F;raw.githubusercontent.com&amp;#x2F;whysooraj&amp;#x2F;agent-setup&amp;#x2F;main&amp;#x2F;install.sh | bash
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;h3 id=&quot;for-windows-native-powershell&quot;&gt;For Windows (Native PowerShell):&lt;&#x2F;h3&gt;
+&lt;pre data-lang=&quot;powershell&quot; class=&quot;language-powershell &quot;&gt;&lt;code class=&quot;language-powershell&quot; data-lang=&quot;powershell&quot;&gt;irm https:&amp;#x2F;&amp;#x2F;raw.githubusercontent.com&amp;#x2F;whysooraj&amp;#x2F;agent-setup&amp;#x2F;main&amp;#x2F;install.ps1 | iex
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;h3 id=&quot;under-the-hood-clean-dual-mode-bootstrap&quot;&gt;Under the Hood: Clean, Dual-Mode Bootstrap&lt;&#x2F;h3&gt;
+&lt;p&gt;The bash installer (&lt;code&gt;install.sh&lt;&#x2F;code&gt;) is designed to work seamlessly in two scenarios:&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Remote Pipe Execution (&lt;code&gt;curl ... | bash&lt;&#x2F;code&gt;):&lt;&#x2F;strong&gt; Detects it is running from a subshell pipe, streams the compressed tarball directly from GitHub into a volatile temporary directory, extracts it, and cleans up immediately on exit using &lt;code&gt;trap&lt;&#x2F;code&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Local Repository Execution (&lt;code&gt;.&#x2F;install.sh&lt;&#x2F;code&gt;):&lt;&#x2F;strong&gt; Detects local folders if the repo was already cloned via git, bypassing network requests entirely.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;pre data-lang=&quot;bash&quot; class=&quot;language-bash &quot;&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;#!&amp;#x2F;usr&amp;#x2F;bin&amp;#x2F;env bash
+set -euo pipefail
+
+DEST_AGENTS=&amp;quot;${HOME}&amp;#x2F;.agents&amp;quot;
+DEST_GEMINI_MCP=&amp;quot;${HOME}&amp;#x2F;.gemini&amp;#x2F;antigravity-cli&amp;#x2F;mcp&amp;quot;
+DEST_GEMINI_PLUGINS=&amp;quot;${HOME}&amp;#x2F;.gemini&amp;#x2F;config&amp;#x2F;plugins&amp;quot;
+
+mkdir -p &amp;quot;${DEST_AGENTS}&amp;quot; &amp;quot;${DEST_GEMINI_MCP}&amp;quot; &amp;quot;${DEST_GEMINI_PLUGINS}&amp;quot;
+
+SCRIPT_DIR=&amp;quot;$(cd &amp;quot;$(dirname &amp;quot;${BASH_SOURCE[0]:-$0}&amp;quot;)&amp;quot; 2&amp;gt;&amp;#x2F;dev&amp;#x2F;null &amp;amp;&amp;amp; pwd || true)&amp;quot;
+
+if [[ -d &amp;quot;${SCRIPT_DIR}&amp;#x2F;agents&amp;quot; &amp;amp;&amp;amp; -d &amp;quot;${SCRIPT_DIR}&amp;#x2F;gemini&amp;quot; ]]; then
+    SOURCE_DIR=&amp;quot;${SCRIPT_DIR}&amp;quot;
+else
+    TEMP_DIR=&amp;quot;$(mktemp -d)&amp;quot;
+    trap &amp;#x27;rm -rf &amp;quot;${TEMP_DIR}&amp;quot;&amp;#x27; EXIT
+    curl -fsSL &amp;quot;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;whysooraj&amp;#x2F;agent-setup&amp;#x2F;archive&amp;#x2F;refs&amp;#x2F;heads&amp;#x2F;main.tar.gz&amp;quot; -o &amp;quot;${TEMP_DIR}&amp;#x2F;bundle.tar.gz&amp;quot;
+    tar -xzf &amp;quot;${TEMP_DIR}&amp;#x2F;bundle.tar.gz&amp;quot; -C &amp;quot;${TEMP_DIR}&amp;quot;
+    SOURCE_DIR=&amp;quot;${TEMP_DIR}&amp;#x2F;agent-setup-main&amp;quot;
+fi
+
+# Deploy skills, MCP tool definitions, plugins, and root rules
+cp -r &amp;quot;${SOURCE_DIR}&amp;#x2F;agents&amp;#x2F;&amp;quot;* &amp;quot;${DEST_AGENTS}&amp;#x2F;&amp;quot;
+cp -r &amp;quot;${SOURCE_DIR}&amp;#x2F;gemini&amp;#x2F;mcp&amp;#x2F;&amp;quot;* &amp;quot;${DEST_GEMINI_MCP}&amp;#x2F;&amp;quot;
+cp -r &amp;quot;${SOURCE_DIR}&amp;#x2F;gemini&amp;#x2F;plugins&amp;#x2F;&amp;quot;* &amp;quot;${DEST_GEMINI_PLUGINS}&amp;#x2F;&amp;quot;
+cp &amp;quot;${SOURCE_DIR}&amp;#x2F;root_configs&amp;#x2F;AGENTS.md&amp;quot; &amp;quot;${HOME}&amp;#x2F;AGENTS.md&amp;quot;
+cp &amp;quot;${SOURCE_DIR}&amp;#x2F;root_configs&amp;#x2F;GEMINI.md&amp;quot; &amp;quot;${HOME}&amp;#x2F;GEMINI.md&amp;quot;
+
+# Ensure execution flags on background daemons
+chmod +x &amp;quot;${DEST_AGENTS}&amp;#x2F;scripts&amp;#x2F;&amp;quot;* 2&amp;gt;&amp;#x2F;dev&amp;#x2F;null || true
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;p&gt;The Windows PowerShell script (&lt;code&gt;install.ps1&lt;&#x2F;code&gt;) mirrors this exact structure, utilizing &lt;code&gt;$env:USERPROFILE&lt;&#x2F;code&gt;, &lt;code&gt;Invoke-WebRequest&lt;&#x2F;code&gt;, and &lt;code&gt;Expand-Archive&lt;&#x2F;code&gt; without requiring WSL or Git Bash.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;the-cold-start-transformation&quot;&gt;The Cold-Start Transformation&lt;&#x2F;h2&gt;
+&lt;p&gt;Here is what happens when you run this one-liner on a brand-new cloud VM or clean developer laptop:&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;0.0s - 1.2s&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Tarball downloads and unpacks into memory.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;1.2s - 2.8s&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Skills library (300+ skills and playbooks) is staged under &lt;code&gt;~&#x2F;.agents&#x2F;skills&#x2F;&lt;&#x2F;code&gt;.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;2.8s - 3.9s&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: MCP server definitions and plugin hooks are linked to Antigravity and Gemini CLI.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;3.9s - 4.8s&lt;&#x2F;code&gt;&lt;&#x2F;strong&gt;: Global behavioral rules are established in user root, and helper daemons receive executable flags.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;&lt;strong&gt;Total time: ~4.8 seconds.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;Launch your AI agent, and it immediately has:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Access to your full skill catalog.&lt;&#x2F;li&gt;
+&lt;li&gt;Memory sync daemons configured.&lt;&#x2F;li&gt;
+&lt;li&gt;Rules enforcing strict test-before-assertions behavior.&lt;&#x2F;li&gt;
+&lt;li&gt;Token optimization proxies active.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;No configuration drift. No forgotten system prompts. No manual file copying.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;what-i-learned-building-agent-dotfiles&quot;&gt;What I Learned Building Agent Dotfiles&lt;&#x2F;h2&gt;
+&lt;h3 id=&quot;1-agents-need-hard-guardrails-not-just-clever-prompts&quot;&gt;1. Agents Need Hard Guardrails, Not Just Clever Prompts&lt;&#x2F;h3&gt;
+&lt;p&gt;Prompting an agent with &lt;em&gt;&quot;please write clean code and don&#x27;t make assumptions&quot;&lt;&#x2F;em&gt; fails under stress. But backing that up with &lt;strong&gt;Ponytail&lt;&#x2F;strong&gt; (which flags unnecessary abstractions), &lt;strong&gt;Superpowers&lt;&#x2F;strong&gt; (which forces a test to fail before code is touched), and &lt;strong&gt;Verification Rules&lt;&#x2F;strong&gt; (which forbids claiming victory without running tests) produces deterministic, senior-grade output.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;2-cross-platform-parity-is-non-negotiable&quot;&gt;2. Cross-Platform Parity is Non-Negotiable&lt;&#x2F;h3&gt;
+&lt;p&gt;Developers do not live in a single operating system. We jump from macOS at work, to Linux desktops at home, to Windows workstations with WSL for gaming and hardware access. Having identical agent behavior across all three operating systems eliminates mental friction.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;3-agentfiles-are-the-new-dotfiles&quot;&gt;3. Agentfiles are the New Dotfiles&lt;&#x2F;h3&gt;
+&lt;p&gt;Ten years ago, every developer maintained a &lt;code&gt;dotfiles&lt;&#x2F;code&gt; repo for their &lt;code&gt;.bashrc&lt;&#x2F;code&gt;, &lt;code&gt;.vimrc&lt;&#x2F;code&gt;, and &lt;code&gt;.tmux.conf&lt;&#x2F;code&gt;. In 2026, &lt;strong&gt;Agentfiles&lt;&#x2F;strong&gt; are just as critical. The tools and directives you arm your AI pair-programmer with determine whether it generates technical debt or ships robust production code.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;get-started&quot;&gt;Get Started&lt;&#x2F;h2&gt;
+&lt;p&gt;You can inspect, fork, or run the setup on your own machines:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;📦 &lt;strong&gt;GitHub Repository:&lt;&#x2F;strong&gt; &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;whysooraj&#x2F;agent-setup&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;🚀 &lt;strong&gt;One-Line Install:&lt;&#x2F;strong&gt;&lt;pre data-lang=&quot;bash&quot; class=&quot;language-bash &quot;&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;curl -fsSL https:&amp;#x2F;&amp;#x2F;raw.githubusercontent.com&amp;#x2F;whysooraj&amp;#x2F;agent-setup&amp;#x2F;main&amp;#x2F;install.sh | bash
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Stop configuring agents by hand. Treat your AI environment as version-controlled code.&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+</feed>
