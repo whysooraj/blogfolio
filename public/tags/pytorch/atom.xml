@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - PyTorch</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/pytorch/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <link rel="self" type="application/atom+xml" href="https://whysooraj.github.io/blogfolio/tags/pytorch/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-09-04T00:00:00+00:00</updated>
-    <id>https://blog.whysooraj.is-a.dev/tags/pytorch/atom.xml</id>
+    <id>https://whysooraj.github.io/blogfolio/tags/pytorch/atom.xml</id>
     <entry xml:lang="en">
         <title>Quanevac</title>
         <published>2026-09-04T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/quanevac/"/>
-        <id>https://blog.whysooraj.is-a.dev/projects/quanevac/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/projects/quanevac/"/>
+        <id>https://whysooraj.github.io/blogfolio/projects/quanevac/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/quanevac/">&lt;p&gt;Quantum-enhanced evacuation routing system integrating PyTorch LSTM flood prediction, Qiskit QAOA &#x2F; IBM Quantum hardware, and OSRM real road mapping.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/projects/quanevac/">&lt;p&gt;Quantum-enhanced evacuation routing system integrating PyTorch LSTM flood prediction, Qiskit QAOA &#x2F; IBM Quantum hardware, and OSRM real road mapping.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Severe coastal cyclones disrupt critical transit networks within hours. Classical heuristic routers struggle to assign congestion-free escape routes when storm surges submerge arterial highways. Quanevac couples temporal deep learning flood forecasts with quantum combinatorial optimization.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;

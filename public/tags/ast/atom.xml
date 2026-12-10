@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - AST</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/ast/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <link rel="self" type="application/atom+xml" href="https://whysooraj.github.io/blogfolio/tags/ast/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-11-26T00:00:00+00:00</updated>
-    <id>https://blog.whysooraj.is-a.dev/tags/ast/atom.xml</id>
+    <id>https://whysooraj.github.io/blogfolio/tags/ast/atom.xml</id>
     <entry xml:lang="en">
         <title>prism</title>
         <published>2026-11-26T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/prism/"/>
-        <id>https://blog.whysooraj.is-a.dev/projects/prism/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/projects/prism/"/>
+        <id>https://whysooraj.github.io/blogfolio/projects/prism/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/prism/">&lt;p&gt;Deterministic web layout inspection and structural repository intelligence engine for AI coding agents via Model Context Protocol (MCP) and open Agent Skills (&lt;code&gt;agentskills.io&lt;&#x2F;code&gt;).&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/projects/prism/">&lt;p&gt;Deterministic web layout inspection and structural repository intelligence engine for AI coding agents via Model Context Protocol (MCP) and open Agent Skills (&lt;code&gt;agentskills.io&lt;&#x2F;code&gt;).&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;AI coding agents are notoriously bad at frontend QA and deep codebase navigation because they operate on low-signal approximations. When reviewing web UI, LLMs either get raw uncomputed HTML (missing rendered box dimensions, computed fonts, and colors) or downscaled screenshots where padding shifts, alignment drift, and WCAG contrast violations cannot be mathematically verified. When navigating foreign repositories, they either dump whole files into context (saturating tokens) or use naive string regexes lacking AST symbol understanding.&lt;&#x2F;p&gt;
 &lt;p&gt;Prism bridges this gap by turning web pages and codebases into deterministic, queryable facts.&lt;&#x2F;p&gt;

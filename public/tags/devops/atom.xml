@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - devops</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/devops/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <link rel="self" type="application/atom+xml" href="https://whysooraj.github.io/blogfolio/tags/devops/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-11-12T00:00:00+00:00</updated>
-    <id>https://blog.whysooraj.is-a.dev/tags/devops/atom.xml</id>
+    <id>https://whysooraj.github.io/blogfolio/tags/devops/atom.xml</id>
     <entry xml:lang="en">
         <title>Zero-Drift AI: Bootstrapping a Universal Agent Environment in 5 Seconds</title>
         <published>2026-11-12T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/zero-drift-universal-agent-setup/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/zero-drift-universal-agent-setup/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; AI coding assistants like Claude Code, Gemini CLI, and Antigravity are only as effective as the tools, behavioral guardrails, and persistent context you give them. But moving between personal laptops, dual-boot Linux desktops, WSL2 on Windows, and ephemeral cloud VMs usually means facing &quot;agent amnesia&quot; and endless configuration drift. I created &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;agent-setup&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — a universal, cross-platform bootstrap package that deploys custom agent skills, Model Context Protocol (MCP) servers, runtime plugins, and system rules in under 5 seconds with a single curl or PowerShell one-liner.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/zero-drift-universal-agent-setup/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; AI coding assistants like Claude Code, Gemini CLI, and Antigravity are only as effective as the tools, behavioral guardrails, and persistent context you give them. But moving between personal laptops, dual-boot Linux desktops, WSL2 on Windows, and ephemeral cloud VMs usually means facing &quot;agent amnesia&quot; and endless configuration drift. I created &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;agent-setup&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — a universal, cross-platform bootstrap package that deploys custom agent skills, Model Context Protocol (MCP) servers, runtime plugins, and system rules in under 5 seconds with a single curl or PowerShell one-liner.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-silent-problem-ai-agent-drift&quot;&gt;The Silent Problem: AI Agent Drift&lt;&#x2F;h2&gt;
 &lt;p&gt;If you use agentic AI tools daily to write production software, you&#x27;ve likely noticed a frustrating phenomenon:&lt;&#x2F;p&gt;

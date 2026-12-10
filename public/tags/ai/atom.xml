@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - ai</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/ai/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <link rel="self" type="application/atom+xml" href="https://whysooraj.github.io/blogfolio/tags/ai/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-11-12T00:00:00+00:00</updated>
-    <id>https://blog.whysooraj.is-a.dev/tags/ai/atom.xml</id>
+    <id>https://whysooraj.github.io/blogfolio/tags/ai/atom.xml</id>
     <entry xml:lang="en">
         <title>Building an Instant Sub-35ms Local File Organizer with Laya Engine</title>
         <published>2026-11-12T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; Your &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; folder is probably a digital landfill of invoices, code snippets, git patches, tarballs, and temporary test dumps. Traditional regex-based sorting scripts are too dumb to understand context, while throwing GPT-4 or local 7B LLMs at the problem is slow (1–2 seconds per file), expensive, and leaks sensitive documents off-device. I built &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; using &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — an open-source non-autoregressive decision engine that sorts files into 12 distinct categories in &lt;strong&gt;sub-35ms forward passes&lt;&#x2F;strong&gt; entirely on local CPU.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; Your &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; folder is probably a digital landfill of invoices, code snippets, git patches, tarballs, and temporary test dumps. Traditional regex-based sorting scripts are too dumb to understand context, while throwing GPT-4 or local 7B LLMs at the problem is slow (1–2 seconds per file), expensive, and leaks sensitive documents off-device. I built &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; using &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — an open-source non-autoregressive decision engine that sorts files into 12 distinct categories in &lt;strong&gt;sub-35ms forward passes&lt;&#x2F;strong&gt; entirely on local CPU.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-chaos-of-the-downloads-folder&quot;&gt;The Chaos of the Downloads Folder&lt;&#x2F;h2&gt;
 &lt;p&gt;Every developer has the same dark secret: the &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; and &lt;code&gt;~&#x2F;Desktop&lt;&#x2F;code&gt; directories are unholy graveyards.&lt;&#x2F;p&gt;
@@ -234,10 +234,10 @@ python3 laya_organizer.py ~&amp;#x2F;Downloads -o ~&amp;#x2F;Organized
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/why-im-ditching-llm-classifiers-for-laya/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/why-im-ditching-llm-classifiers-for-laya/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; LLMs are great at writing essays, but using a 7B+ token-generating LLM to decide whether a file is an invoice or a resume is slow, expensive, and prone to hallucinations. I&#x27;ve been exploring non-autoregressive &quot;System 1&quot; decision engines like &lt;strong&gt;TypeSafe Jev&lt;&#x2F;strong&gt; and &lt;strong&gt;Laya&lt;&#x2F;strong&gt;, and built a sub-35ms local file organizer called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/why-im-ditching-llm-classifiers-for-laya/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; LLMs are great at writing essays, but using a 7B+ token-generating LLM to decide whether a file is an invoice or a resume is slow, expensive, and prone to hallucinations. I&#x27;ve been exploring non-autoregressive &quot;System 1&quot; decision engines like &lt;strong&gt;TypeSafe Jev&lt;&#x2F;strong&gt; and &lt;strong&gt;Laya&lt;&#x2F;strong&gt;, and built a sub-35ms local file organizer called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-flaw-in-llm-based-routing-classification&quot;&gt;The Flaw in LLM-Based Routing &amp;amp; Classification&lt;&#x2F;h2&gt;
 &lt;p&gt;If you&#x27;ve built AI workflows or agent swarms recently, you&#x27;ve probably hit this wall:&lt;&#x2F;p&gt;
@@ -311,10 +311,10 @@ Files Moved &amp;lt;── Sorted Category &amp;amp; Junk Check &amp;lt;──�
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/vibethinker-3b-reasoning-vs-agency/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/vibethinker-3b-reasoning-vs-agency/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/vibethinker-3b-reasoning-vs-agency/">&lt;p&gt;In June 2026, Weibo AI introduced &lt;strong&gt;VibeThinker:3B&lt;&#x2F;strong&gt;, a 3-billion-parameter model that disrupted the conventional correlation between model scale and reasoning capability. Built on the Qwen2.5-Coder-3B foundation, VibeThinker:3B matches or exceeds frontier models orders of magnitude larger on highly structured reasoning benchmarks.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/vibethinker-3b-reasoning-vs-agency/">&lt;p&gt;In June 2026, Weibo AI introduced &lt;strong&gt;VibeThinker:3B&lt;&#x2F;strong&gt;, a 3-billion-parameter model that disrupted the conventional correlation between model scale and reasoning capability. Built on the Qwen2.5-Coder-3B foundation, VibeThinker:3B matches or exceeds frontier models orders of magnitude larger on highly structured reasoning benchmarks.&lt;&#x2F;p&gt;
 &lt;p&gt;Yet, when integrated into autonomous agentic coding frameworks (such as SWE-bench environments or multi-tool developer loops), the model’s performance degrades rapidly. This analysis explores the technical architecture driving VibeThinker’s success and the underlying limitations that prevent its application in agentic workflows.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;benchmarks-redefining-efficiency-in-closed-world-logic&quot;&gt;Benchmarks: Redefining Efficiency in Closed-World Logic&lt;&#x2F;h2&gt;
@@ -367,10 +367,10 @@ Files Moved &amp;lt;── Sorted Category &amp;amp; Junk Check &amp;lt;──�
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/codeweaver-launch/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/codeweaver-launch/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/codeweaver-launch/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; I built a lightweight local proxy called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;CodeWeaver&quot;&gt;CodeWeaver&lt;&#x2F;a&gt; that translates Claude Code&#x27;s Anthropic API calls into Google Cloud Code Assist requests — using your existing Gemini CLI OAuth session. Zero dependencies, one file, ~500 lines.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-problem&quot;&gt;The Problem&lt;&#x2F;h2&gt;
 &lt;p&gt;If you&#x27;re a developer working with AI coding agents, you&#x27;ve probably noticed a split in the ecosystem:&lt;&#x2F;p&gt;

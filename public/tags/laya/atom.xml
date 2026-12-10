@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - Laya</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/laya/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <link rel="self" type="application/atom+xml" href="https://whysooraj.github.io/blogfolio/tags/laya/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-11-12T00:00:00+00:00</updated>
-    <id>https://blog.whysooraj.is-a.dev/tags/laya/atom.xml</id>
+    <id>https://whysooraj.github.io/blogfolio/tags/laya/atom.xml</id>
     <entry xml:lang="en">
         <title>Building an Instant Sub-35ms Local File Organizer with Laya Engine</title>
         <published>2026-11-12T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; Your &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; folder is probably a digital landfill of invoices, code snippets, git patches, tarballs, and temporary test dumps. Traditional regex-based sorting scripts are too dumb to understand context, while throwing GPT-4 or local 7B LLMs at the problem is slow (1–2 seconds per file), expensive, and leaks sensitive documents off-device. I built &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; using &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — an open-source non-autoregressive decision engine that sorts files into 12 distinct categories in &lt;strong&gt;sub-35ms forward passes&lt;&#x2F;strong&gt; entirely on local CPU.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; Your &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; folder is probably a digital landfill of invoices, code snippets, git patches, tarballs, and temporary test dumps. Traditional regex-based sorting scripts are too dumb to understand context, while throwing GPT-4 or local 7B LLMs at the problem is slow (1–2 seconds per file), expensive, and leaks sensitive documents off-device. I built &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; using &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — an open-source non-autoregressive decision engine that sorts files into 12 distinct categories in &lt;strong&gt;sub-35ms forward passes&lt;&#x2F;strong&gt; entirely on local CPU.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-chaos-of-the-downloads-folder&quot;&gt;The Chaos of the Downloads Folder&lt;&#x2F;h2&gt;
 &lt;p&gt;Every developer has the same dark secret: the &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; and &lt;code&gt;~&#x2F;Desktop&lt;&#x2F;code&gt; directories are unholy graveyards.&lt;&#x2F;p&gt;
@@ -234,10 +234,10 @@ python3 laya_organizer.py ~&amp;#x2F;Downloads -o ~&amp;#x2F;Organized
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/laya-file-organizer/"/>
-        <id>https://blog.whysooraj.is-a.dev/projects/laya-file-organizer/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/projects/laya-file-organizer/"/>
+        <id>https://whysooraj.github.io/blogfolio/projects/laya-file-organizer/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/laya-file-organizer/">&lt;p&gt;Sub-35ms local AI file organizer powered by Laya non-autoregressive System 1 decision engine without cloud API latency or token cost.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/projects/laya-file-organizer/">&lt;p&gt;Sub-35ms local AI file organizer powered by Laya non-autoregressive System 1 decision engine without cloud API latency or token cost.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Organizing cluttered download folders with cloud LLMs is slow, expensive, and leaks private file paths to remote APIs. Traditional regex scripts are too rigid to understand diverse naming schemes. I wanted an instant, zero-cloud tool that runs locally and categorizes files in a fraction of a second.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
@@ -269,10 +269,10 @@ python3 laya_organizer.py ~&amp;#x2F;Downloads -o ~&amp;#x2F;Organized
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/why-im-ditching-llm-classifiers-for-laya/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/why-im-ditching-llm-classifiers-for-laya/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/why-im-ditching-llm-classifiers-for-laya/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; LLMs are great at writing essays, but using a 7B+ token-generating LLM to decide whether a file is an invoice or a resume is slow, expensive, and prone to hallucinations. I&#x27;ve been exploring non-autoregressive &quot;System 1&quot; decision engines like &lt;strong&gt;TypeSafe Jev&lt;&#x2F;strong&gt; and &lt;strong&gt;Laya&lt;&#x2F;strong&gt;, and built a sub-35ms local file organizer called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/why-im-ditching-llm-classifiers-for-laya/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; LLMs are great at writing essays, but using a 7B+ token-generating LLM to decide whether a file is an invoice or a resume is slow, expensive, and prone to hallucinations. I&#x27;ve been exploring non-autoregressive &quot;System 1&quot; decision engines like &lt;strong&gt;TypeSafe Jev&lt;&#x2F;strong&gt; and &lt;strong&gt;Laya&lt;&#x2F;strong&gt;, and built a sub-35ms local file organizer called &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-flaw-in-llm-based-routing-classification&quot;&gt;The Flaw in LLM-Based Routing &amp;amp; Classification&lt;&#x2F;h2&gt;
 &lt;p&gt;If you&#x27;ve built AI workflows or agent swarms recently, you&#x27;ve probably hit this wall:&lt;&#x2F;p&gt;

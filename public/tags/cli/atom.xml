@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>whysooraj&#x27;s Portfolio - CLI</title>
     <subtitle>Portfolio showcasing projects and research.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/cli/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <link rel="self" type="application/atom+xml" href="https://whysooraj.github.io/blogfolio/tags/cli/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-11-25T00:00:00+00:00</updated>
-    <id>https://blog.whysooraj.is-a.dev/tags/cli/atom.xml</id>
+    <id>https://whysooraj.github.io/blogfolio/tags/cli/atom.xml</id>
     <entry xml:lang="en">
         <title>dev-context</title>
         <published>2026-11-25T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/dev-context/"/>
-        <id>https://blog.whysooraj.is-a.dev/projects/dev-context/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/projects/dev-context/"/>
+        <id>https://whysooraj.github.io/blogfolio/projects/dev-context/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/dev-context/">&lt;p&gt;Local-first development context engine, cross-agent session handoff CLI (&lt;code&gt;dc&lt;&#x2F;code&gt;), and zero-dependency stdio MCP server for Antigravity, Claude Code, Cursor, and Codex.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/projects/dev-context/">&lt;p&gt;Local-first development context engine, cross-agent session handoff CLI (&lt;code&gt;dc&lt;&#x2F;code&gt;), and zero-dependency stdio MCP server for Antigravity, Claude Code, Cursor, and Codex.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Whenever you switch repositories or hit an LLM context limit mid-refactor, the next coding agent wakes up blind. Minutes disappear re-running &lt;code&gt;git status&lt;&#x2F;code&gt;, scanning recent diffs, rediscovering blockers across sibling repositories, and re-explaining the exact next step. I wanted a sub-second, zero-dependency local layer that persists session state on disk and hands off concrete operational context across any coding agent.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
@@ -73,10 +73,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/building-sub-35ms-laya-file-organizer/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; Your &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; folder is probably a digital landfill of invoices, code snippets, git patches, tarballs, and temporary test dumps. Traditional regex-based sorting scripts are too dumb to understand context, while throwing GPT-4 or local 7B LLMs at the problem is slow (1–2 seconds per file), expensive, and leaks sensitive documents off-device. I built &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; using &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — an open-source non-autoregressive decision engine that sorts files into 12 distinct categories in &lt;strong&gt;sub-35ms forward passes&lt;&#x2F;strong&gt; entirely on local CPU.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/building-sub-35ms-laya-file-organizer/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; Your &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; folder is probably a digital landfill of invoices, code snippets, git patches, tarballs, and temporary test dumps. Traditional regex-based sorting scripts are too dumb to understand context, while throwing GPT-4 or local 7B LLMs at the problem is slow (1–2 seconds per file), expensive, and leaks sensitive documents off-device. I built &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;laya-file-organizer&quot;&gt;laya-file-organizer&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; using &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;NandhaKishorM&#x2F;laya&quot;&gt;Laya&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — an open-source non-autoregressive decision engine that sorts files into 12 distinct categories in &lt;strong&gt;sub-35ms forward passes&lt;&#x2F;strong&gt; entirely on local CPU.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-chaos-of-the-downloads-folder&quot;&gt;The Chaos of the Downloads Folder&lt;&#x2F;h2&gt;
 &lt;p&gt;Every developer has the same dark secret: the &lt;code&gt;~&#x2F;Downloads&lt;&#x2F;code&gt; and &lt;code&gt;~&#x2F;Desktop&lt;&#x2F;code&gt; directories are unholy graveyards.&lt;&#x2F;p&gt;
@@ -287,10 +287,10 @@ python3 laya_organizer.py ~&amp;#x2F;Downloads -o ~&amp;#x2F;Organized
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/"/>
-        <id>https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/blog/zero-drift-universal-agent-setup/"/>
+        <id>https://whysooraj.github.io/blogfolio/blog/zero-drift-universal-agent-setup/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/zero-drift-universal-agent-setup/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; AI coding assistants like Claude Code, Gemini CLI, and Antigravity are only as effective as the tools, behavioral guardrails, and persistent context you give them. But moving between personal laptops, dual-boot Linux desktops, WSL2 on Windows, and ephemeral cloud VMs usually means facing &quot;agent amnesia&quot; and endless configuration drift. I created &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;agent-setup&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — a universal, cross-platform bootstrap package that deploys custom agent skills, Model Context Protocol (MCP) servers, runtime plugins, and system rules in under 5 seconds with a single curl or PowerShell one-liner.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/blog/zero-drift-universal-agent-setup/">&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; AI coding assistants like Claude Code, Gemini CLI, and Antigravity are only as effective as the tools, behavioral guardrails, and persistent context you give them. But moving between personal laptops, dual-boot Linux desktops, WSL2 on Windows, and ephemeral cloud VMs usually means facing &quot;agent amnesia&quot; and endless configuration drift. I created &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;whysooraj&#x2F;agent-setup&quot;&gt;agent-setup&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt; — a universal, cross-platform bootstrap package that deploys custom agent skills, Model Context Protocol (MCP) servers, runtime plugins, and system rules in under 5 seconds with a single curl or PowerShell one-liner.&lt;&#x2F;p&gt;
 &lt;hr &#x2F;&gt;
 &lt;h2 id=&quot;the-silent-problem-ai-agent-drift&quot;&gt;The Silent Problem: AI Agent Drift&lt;&#x2F;h2&gt;
 &lt;p&gt;If you use agentic AI tools daily to write production software, you&#x27;ve likely noticed a frustrating phenomenon:&lt;&#x2F;p&gt;
@@ -457,10 +457,10 @@ chmod +x &amp;quot;${DEST_AGENTS}&amp;#x2F;scripts&amp;#x2F;&amp;quot;* 2&amp;gt
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/projects/agent-setup/"/>
-        <id>https://blog.whysooraj.is-a.dev/projects/agent-setup/</id>
+        <link rel="alternate" type="text/html" href="https://whysooraj.github.io/blogfolio/projects/agent-setup/"/>
+        <id>https://whysooraj.github.io/blogfolio/projects/agent-setup/</id>
         
-        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/projects/agent-setup/">&lt;p&gt;Universal cross-platform installer bundling standardized AI agent skills, plugins, MCP configurations, and system rules into a one-line curl or PowerShell command.&lt;&#x2F;p&gt;
+        <content type="html" xml:base="https://whysooraj.github.io/blogfolio/projects/agent-setup/">&lt;p&gt;Universal cross-platform installer bundling standardized AI agent skills, plugins, MCP configurations, and system rules into a one-line curl or PowerShell command.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;why-it-exists&quot;&gt;Why it exists&lt;&#x2F;h3&gt;
 &lt;p&gt;Setting up AI coding assistants across new machines, WSL environments, and remote instances typically requires cloning multiple repositories, manually moving skill directories, registering MCP servers, and configuring system instructions across hidden folders. I wanted a single, reproducible one-liner to bootstrap my entire agent environment in seconds.&lt;&#x2F;p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;&#x2F;h3&gt;
