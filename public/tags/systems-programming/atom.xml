@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>whysooraj&#x27;s Portfolio - systems-programming</title>
+    <subtitle>Portfolio showcasing projects and research.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://blog.whysooraj.is-a.dev/tags/systems-programming/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <id>https://blog.whysooraj.is-a.dev/tags/systems-programming/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Blood Language: Hype vs. Reality, Why It&#x27;s Fast, and Whether Rust Should Worry</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://blog.whysooraj.is-a.dev/blog/exploring-blood-language/"/>
+        <id>https://blog.whysooraj.is-a.dev/blog/exploring-blood-language/</id>
+        
+        <content type="html" xml:base="https://blog.whysooraj.is-a.dev/blog/exploring-blood-language/">&lt;p&gt;&lt;img src=&quot;&#x2F;images&#x2F;blood-language-banner.jpg&quot; alt=&quot;Blood Language Banner&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;TL;DR:&lt;&#x2F;strong&gt; &lt;a href=&quot;https:&#x2F;&#x2F;blood-lang.org&#x2F;&quot;&gt;Blood&lt;&#x2F;a&gt; (&lt;code&gt;v0.0.25&lt;&#x2F;code&gt;) is an open-source, pre-alpha systems programming language built by &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;anomalyco&#x2F;blood&quot;&gt;Anomaly&lt;&#x2F;a&gt; (the team behind OpenCode). It promises compile-time memory safety without garbage collection &lt;em&gt;or&lt;&#x2F;em&gt; Rust-style lifetime annotations, explicit typed effects (&lt;code&gt;needs&lt;&#x2F;code&gt; and &lt;code&gt;fails&lt;&#x2F;code&gt;), and sub-second incremental builds. Is it all hype? No. Is it ready to replace Rust tomorrow? Also no. Here is the honest breakdown.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;why-do-we-even-need-a-new-language&quot;&gt;Why Do We Even Need a New Language?&lt;&#x2F;h2&gt;
+&lt;p&gt;Every few months a new systems language shows up promising to fix C++. Most of them end up reinventing a subset of Rust or Go with slightly nicer syntax.&lt;&#x2F;p&gt;
+&lt;p&gt;Blood exists because of a specific, modern bottleneck: &lt;strong&gt;codebases are now written by both humans and AI agents&lt;&#x2F;strong&gt;, and our current languages weren&#x27;t designed for that reality.&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;C and C++&lt;&#x2F;strong&gt; give you raw speed, but zero guardrails. One bad pointer or hidden global mutation and an agent (or a tired human) introduces a silent memory bug.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Rust&lt;&#x2F;strong&gt; gives you ironclad safety, but forces you to fight &lt;code&gt;&#x27;a&lt;&#x2F;code&gt; lifetime annotations and borrow-checker gymnastics. For an AI agent iterating in a tight loop, or a human prototyping a system, compile times and lifetime ceremony slow everything down.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Go, Python, and TypeScript&lt;&#x2F;strong&gt; are fast to write, but rely on garbage collection, dynamic dispatch, or runtime exceptions that hide what a function actually touches.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Blood&#x27;s thesis is simple: &lt;strong&gt;keep systems-level performance and compile-time safety, drop the lifetime-annotation tax, and make every side effect explicit in the function signature.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;why-blood-is-fast-runtime-and-compiler&quot;&gt;Why Blood Is Fast (Runtime AND Compiler)&lt;&#x2F;h2&gt;
+&lt;p&gt;When people say a language is &quot;fast,&quot; they usually mean one of two things: how fast the compiled binary runs, or how fast the compiler checks your code. Blood targets both.&lt;&#x2F;p&gt;
+&lt;h3 id=&quot;1-runtime-speed-no-gc-no-hidden-clones&quot;&gt;1. Runtime Speed: No GC, No Hidden Clones&lt;&#x2F;h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Compile-time ownership without a garbage collector:&lt;&#x2F;strong&gt; Memory is managed deterministically at compile time, compiled down through &lt;strong&gt;LLVM with ThinLTO&lt;&#x2F;strong&gt; (or WebAssembly).&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Explicit call-site ownership:&lt;&#x2F;strong&gt; Parameters borrow by default. If a function mutates or consumes a value, both the signature and the caller must state it (&lt;code&gt;f(mut x)&lt;&#x2F;code&gt; or &lt;code&gt;f(move x)&lt;&#x2F;code&gt;). Because moves and borrows are explicit, you don&#x27;t get accidental deep copies or hidden reference-counting overhead.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Compact data &amp;amp; low-level control:&lt;&#x2F;strong&gt; Blood gives you 24-byte buffer ergonomics, &lt;code&gt;@derive(Copy)&lt;&#x2F;code&gt;, &lt;code&gt;@overflow(wrap)&lt;&#x2F;code&gt;, SIMD primitives, and &lt;code&gt;@budget&lt;&#x2F;code&gt; annotations to catch performance regressions early.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h3 id=&quot;2-compiler-speed-sub-second-incremental-checks&quot;&gt;2. Compiler Speed: Sub-Second Incremental Checks&lt;&#x2F;h3&gt;
+&lt;p&gt;Slow compile times kill flow. Blood&#x27;s compiler is &lt;strong&gt;self-hosting&lt;&#x2F;strong&gt; and built around an incremental query architecture designed to handle multi-million-line repositories with sub-second &lt;code&gt;blood check&lt;&#x2F;code&gt; and &lt;code&gt;blood test&lt;&#x2F;code&gt; reruns. You don&#x27;t wait 45 seconds for a full crate graph to rebuild just because you changed one function.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;hype-vs-reality-is-blood-just-another-rattle&quot;&gt;Hype vs. Reality: Is Blood Just Another &quot;Rattle&quot;?&lt;&#x2F;h2&gt;
+&lt;p&gt;We have seen plenty of hyped languages come and go — languages with flashy landing pages, bold benchmarks, and zero staying power.&lt;&#x2F;p&gt;
+&lt;p&gt;Here is why Blood feels different from pure vaporware:&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;It actually runs today:&lt;&#x2F;strong&gt; You can install &lt;code&gt;v0.0.25&lt;&#x2F;code&gt; in one command, run &lt;code&gt;blood new&lt;&#x2F;code&gt;, &lt;code&gt;blood check&lt;&#x2F;code&gt;, &lt;code&gt;blood test&lt;&#x2F;code&gt;, and compile native binaries right now.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Real dogfooding:&lt;&#x2F;strong&gt; Blood isn&#x27;t just a toy grammar. It ships a self-hosting compiler, native GPU&#x2F;UI libraries (&lt;code&gt;pkg&#x2F;ui&lt;&#x2F;code&gt;, &lt;code&gt;pkg&#x2F;tui&lt;&#x2F;code&gt;), built-in property testing and model checking, and real CLI tools (&lt;code&gt;bgrep&lt;&#x2F;code&gt;, &lt;code&gt;bfd&lt;&#x2F;code&gt;, &lt;code&gt;bjq&lt;&#x2F;code&gt;) written in Blood.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Built-in &lt;code&gt;blood guide&lt;&#x2F;code&gt;:&lt;&#x2F;strong&gt; Instead of burying docs in scattered wikis, the compiler binary itself ships &lt;code&gt;blood guide &amp;lt;topic&amp;gt;&lt;&#x2F;code&gt; covering everything from &lt;code&gt;ownership&lt;&#x2F;code&gt; and &lt;code&gt;effects&lt;&#x2F;code&gt; to &lt;code&gt;ffi&lt;&#x2F;code&gt;, &lt;code&gt;concurrency&lt;&#x2F;code&gt;, and &lt;code&gt;traps&lt;&#x2F;code&gt;.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;That said, &lt;strong&gt;the hype is real, but so is the pre-alpha label.&lt;&#x2F;strong&gt; Don&#x27;t confuse a promising architecture with a battle-tested ecosystem.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;is-rust-dead&quot;&gt;Is Rust Dead?&lt;&#x2F;h2&gt;
+&lt;p&gt;&lt;strong&gt;No. Not even close.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;Rust has a massive ecosystem (&lt;code&gt;crates.io&lt;&#x2F;code&gt;), years of production hardening in the Linux kernel, Cloudflare, AWS, and Discord, and a rock-solid, mathematically proven borrow checker.&lt;&#x2F;p&gt;
+&lt;p&gt;Blood is not killing Rust. If you are shipping critical production infrastructure today, &lt;strong&gt;you still pick Rust&lt;&#x2F;strong&gt;. Where Blood challenges Rust is in &lt;strong&gt;ergonomics and iteration speed&lt;&#x2F;strong&gt;:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;No &lt;code&gt;&#x27;a&lt;&#x2F;code&gt; lifetime annotations cluttering every struct and function signature.&lt;&#x2F;li&gt;
+&lt;li&gt;Explicit &lt;code&gt;needs { std.sys.Fs }&lt;&#x2F;code&gt; and &lt;code&gt;fails { E }&lt;&#x2F;code&gt; effects instead of implicit global I&#x2F;O or sprawling &lt;code&gt;Result&amp;lt;T, Box&amp;lt;dyn Error&amp;gt;&amp;gt;&lt;&#x2F;code&gt; wrappers.&lt;&#x2F;li&gt;
+&lt;li&gt;A single, cohesive 19-verb CLI (&lt;code&gt;new&lt;&#x2F;code&gt;, &lt;code&gt;check&lt;&#x2F;code&gt;, &lt;code&gt;test --fuzz --asan&lt;&#x2F;code&gt;, &lt;code&gt;lint --fix&lt;&#x2F;code&gt;, &lt;code&gt;profile&lt;&#x2F;code&gt;, &lt;code&gt;bench&lt;&#x2F;code&gt;, &lt;code&gt;map&lt;&#x2F;code&gt;, &lt;code&gt;show&lt;&#x2F;code&gt;) instead of stitching together five separate cargo plugins.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;can-humans-actually-use-it-or-is-it-just-for-ai-agents&quot;&gt;Can Humans Actually Use It? (Or Is It Just for AI Agents?)&lt;&#x2F;h2&gt;
+&lt;p&gt;Because Anomaly built &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;anomalyco&#x2F;opencode&quot;&gt;OpenCode&lt;&#x2F;a&gt;, a lot of people assume Blood is an &quot;AI-only&quot; language.&lt;&#x2F;p&gt;
+&lt;p&gt;In practice, &lt;strong&gt;the things that help AI agents also make humans faster:&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Call-site &lt;code&gt;mut&lt;&#x2F;code&gt; and &lt;code&gt;move&lt;&#x2F;code&gt;:&lt;&#x2F;strong&gt; When reading someone else&#x27;s code (or code an agent wrote for you), you immediately see which function calls mutate your data and which ones consume it.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Explicit &lt;code&gt;needs&lt;&#x2F;code&gt; and &lt;code&gt;fails&lt;&#x2F;code&gt;:&lt;&#x2F;strong&gt; You never have to guess whether a helper function secretly hits the network, reads disk, or mutates global state. If &lt;code&gt;std.sys.Host&lt;&#x2F;code&gt; isn&#x27;t provided, it can&#x27;t touch the host.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Clean, familiar syntax:&lt;&#x2F;strong&gt; &lt;code&gt;let&lt;&#x2F;code&gt; is mutable by default (no &lt;code&gt;let mut&lt;&#x2F;code&gt;), &lt;code&gt;.&lt;&#x2F;code&gt; instead of &lt;code&gt;::&lt;&#x2F;code&gt;, &lt;code&gt;if x is .Some(v)&lt;&#x2F;code&gt; pattern matching, &lt;code&gt;&quot;$x ${e}&quot;&lt;&#x2F;code&gt; string interpolation, and inline &lt;code&gt;test &quot;...&quot; { ... }&lt;&#x2F;code&gt; blocks right next to your functions.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;pre data-lang=&quot;blood&quot; class=&quot;language-blood &quot;&gt;&lt;code class=&quot;language-blood&quot; data-lang=&quot;blood&quot;&gt;namespace app
+
+@derive(Copy)
+pub struct Point { x: i64, y: i64 }
+
+pub fn checked(n: i64) -&amp;gt; i64 fails { std.Malformed } {
+    if n &amp;lt; 0 { fail std.Malformed { at: 0 } }
+    n
+}
+
+test &amp;quot;points&amp;quot; {
+    let p = Point { x: 1, y: 2 }
+    let total = p.x + p.y + checked(2)?
+    assert total == 5
+}
+&lt;&#x2F;code&gt;&lt;&#x2F;pre&gt;
+&lt;p&gt;Humans can read and write this without fighting the syntax.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;how-reliable-is-it-right-now-v0-0-25-reality-check&quot;&gt;How Reliable Is It Right Now? (&lt;code&gt;v0.0.25&lt;&#x2F;code&gt; Reality Check)&lt;&#x2F;h2&gt;
+&lt;p&gt;Let&#x27;s be completely honest about where Blood stands today:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Stage:&lt;&#x2F;strong&gt; &lt;strong&gt;Pre-alpha.&lt;&#x2F;strong&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Stability:&lt;&#x2F;strong&gt; APIs, standard library modules, and language semantics are still evolving. Breaking changes happen between &lt;code&gt;0.0.x&lt;&#x2F;code&gt; releases without backward compatibility guarantees.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Known gaps:&lt;&#x2F;strong&gt; The official &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;anomalyco&#x2F;blood&quot;&gt;GitHub repository&lt;&#x2F;a&gt; explicitly notes that the ownership checker still has edge-case gaps (for example, &lt;code&gt;v0.0.25&lt;&#x2F;code&gt; just patched loop-body temporary view escapes and cold-check regressions).&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Ecosystem:&lt;&#x2F;strong&gt; You won&#x27;t find 100,000 third-party packages yet. You rely on &lt;code&gt;std&lt;&#x2F;code&gt;, C FFI (&lt;code&gt;@ptr&lt;&#x2F;code&gt;, &lt;code&gt;extern service&lt;&#x2F;code&gt;, &lt;code&gt;abi.C&lt;&#x2F;code&gt;), or building what you need.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;&lt;strong&gt;Verdict:&lt;&#x2F;strong&gt; Great for experiments, CLI tools, and learning. Too early for mission-critical production services.&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;who-is-behind-blood-can-we-trust-them-and-what-s-their-goal&quot;&gt;Who Is Behind Blood — Can We Trust Them, and What&#x27;s Their Goal?&lt;&#x2F;h2&gt;
+&lt;p&gt;Blood is developed by &lt;strong&gt;&lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;anomalyco&#x2F;blood&quot;&gt;Anomaly&lt;&#x2F;a&gt;&lt;&#x2F;strong&gt;, the team behind &lt;strong&gt;OpenCode&lt;&#x2F;strong&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;Why does that matter? Because they aren&#x27;t academics building a language for a paper, and they aren&#x27;t a random weekend hobby project. They build developer and AI-agent tooling full-time. Their goal with Blood is clear: &lt;strong&gt;build a systems language where safety, side effects, and performance are transparent at the signature level&lt;&#x2F;strong&gt; — so both human engineers and coding agents can reason about large codebases without hidden state or slow feedback loops.&lt;&#x2F;p&gt;
+&lt;p&gt;You can explore the source, roadmap, and release notes directly on:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Official Website:&lt;&#x2F;strong&gt; &lt;a href=&quot;https:&#x2F;&#x2F;blood-lang.org&#x2F;&quot;&gt;blood-lang.org&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub Repository:&lt;&#x2F;strong&gt; &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;anomalyco&#x2F;blood&quot;&gt;anomalyco&#x2F;blood&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;&lt;img src=&quot;https:&#x2F;&#x2F;blood-lang.org&#x2F;card.png&quot; alt=&quot;Blood Language Overview Card&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;hr &#x2F;&gt;
+&lt;h2 id=&quot;coming-next-the-hands-on-test&quot;&gt;Coming Next: The Hands-On Test&lt;&#x2F;h2&gt;
+&lt;p&gt;Reading &lt;code&gt;blood guide&lt;&#x2F;code&gt; is one thing; shipping real code is another.&lt;&#x2F;p&gt;
+&lt;p&gt;In the &lt;strong&gt;next blog post&lt;&#x2F;strong&gt;, I&#x27;m putting Blood through a hands-on test by building a small project &lt;strong&gt;twice&lt;&#x2F;strong&gt;:&lt;&#x2F;p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;With an AI coding agent&lt;&#x2F;strong&gt; — using &lt;code&gt;blood guide&lt;&#x2F;code&gt;, &lt;code&gt;blood map&lt;&#x2F;code&gt;, &lt;code&gt;blood show&lt;&#x2F;code&gt;, and &lt;code&gt;blood test&lt;&#x2F;code&gt; to see if explicit &lt;code&gt;needs&lt;&#x2F;code&gt;&#x2F;&lt;code&gt;fails&lt;&#x2F;code&gt; signatures actually reduce agent hallucinations and side-effect bugs.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;On my own&lt;&#x2F;strong&gt; — writing it by hand to see how call-site &lt;code&gt;mut&lt;&#x2F;code&gt;&#x2F;&lt;code&gt;move&lt;&#x2F;code&gt; and the ownership checker feel without &lt;code&gt;&#x27;a&lt;&#x2F;code&gt; lifetimes.&lt;&#x2F;li&gt;
+&lt;&#x2F;ol&gt;
+&lt;p&gt;Stay tuned for the benchmarks, compiler errors, and honest verdict.&lt;&#x2F;p&gt;
+</content>
+        
+    </entry>
+</feed>

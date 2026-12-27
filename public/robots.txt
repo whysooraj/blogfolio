@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blog.sooraj.fun/sitemap.xml
+Sitemap: https://blog.whysooraj.is-a.dev/sitemap.xml
