@@ -38,7 +38,7 @@ I create software, simulate physics, and build tools.
 
 ---
 
-<div class="portfolio-grid">
+<div id="about-me" class="portfolio-grid">
 <div class="portfolio-column">
 <article>
 <img src="/images/banner_nebula.jpg" alt="Space Nebula Banner">

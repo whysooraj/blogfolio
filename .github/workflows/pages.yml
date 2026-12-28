@@ -22,6 +22,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: zola@0.22.1
+      - name: Build Site
+        run: zola build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
